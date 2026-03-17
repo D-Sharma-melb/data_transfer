@@ -1,0 +1,432 @@
+[
+  {
+    "_id": 1,
+    "description": NaN,
+    "name": "Director"
+  },
+  {
+    "_id": 2,
+    "description": NaN,
+    "name": "Writer"
+  },
+  {
+    "_id": 3,
+    "description": NaN,
+    "name": "Key Cast"
+  },
+  {
+    "_id": 4,
+    "description": NaN,
+    "name": "Producer"
+  },
+  {
+    "_id": 5,
+    "description": NaN,
+    "name": "Screenwriter"
+  },
+  {
+    "_id": 6,
+    "description": NaN,
+    "name": "Lead Actor"
+  },
+  {
+    "_id": 7,
+    "description": NaN,
+    "name": "Supporting Actor"
+  },
+  {
+    "_id": 8,
+    "description": NaN,
+    "name": "Cinematographer"
+  },
+  {
+    "_id": 9,
+    "description": NaN,
+    "name": "Editor"
+  },
+  {
+    "_id": 10,
+    "description": NaN,
+    "name": "Production Designer"
+  },
+  {
+    "_id": 11,
+    "description": NaN,
+    "name": "Production Design"
+  },
+  {
+    "_id": 12,
+    "description": NaN,
+    "name": "First Assistant Director"
+  },
+  {
+    "_id": 13,
+    "description": NaN,
+    "name": "Sound Design"
+  },
+  {
+    "_id": 14,
+    "description": NaN,
+    "name": "Sound Recordist"
+  },
+  {
+    "_id": 15,
+    "description": NaN,
+    "name": "Colourist"
+  },
+  {
+    "_id": 16,
+    "description": NaN,
+    "name": "Gaffer"
+  },
+  {
+    "_id": 17,
+    "description": NaN,
+    "name": "First Assistant Camera"
+  },
+  {
+    "_id": 18,
+    "description": NaN,
+    "name": "Second Assistant Camera"
+  },
+  {
+    "_id": 19,
+    "description": NaN,
+    "name": "LX Assistant"
+  },
+  {
+    "_id": 20,
+    "description": NaN,
+    "name": "Title Design"
+  },
+  {
+    "_id": 21,
+    "description": NaN,
+    "name": "Wardrobe"
+  },
+  {
+    "_id": 22,
+    "description": NaN,
+    "name": "Music Composer"
+  },
+  {
+    "_id": 23,
+    "description": NaN,
+    "name": "Poducer"
+  },
+  {
+    "_id": 24,
+    "description": NaN,
+    "name": "Location Management"
+  },
+  {
+    "_id": 25,
+    "description": NaN,
+    "name": "Actor"
+  },
+  {
+    "_id": 26,
+    "description": NaN,
+    "name": "Composer"
+  },
+  {
+    "_id": 27,
+    "description": NaN,
+    "name": "Director of Photography"
+  },
+  {
+    "_id": 28,
+    "description": NaN,
+    "name": "Data Wrangler"
+  },
+  {
+    "_id": 29,
+    "description": NaN,
+    "name": "Music Producer"
+  },
+  {
+    "_id": 30,
+    "description": NaN,
+    "name": "1st Assistant Director"
+  },
+  {
+    "_id": 31,
+    "description": NaN,
+    "name": "Head of Art Department"
+  },
+  {
+    "_id": 32,
+    "description": NaN,
+    "name": "2nd Assistant Camera"
+  },
+  {
+    "_id": 33,
+    "description": NaN,
+    "name": "SFX Makeup"
+  },
+  {
+    "_id": 34,
+    "description": NaN,
+    "name": "Boom Operator"
+  },
+  {
+    "_id": 35,
+    "description": NaN,
+    "name": "Sound Designer"
+  },
+  {
+    "_id": 36,
+    "description": NaN,
+    "name": "Behind the Scenes"
+  },
+  {
+    "_id": 37,
+    "description": NaN,
+    "name": "Continuity"
+  },
+  {
+    "_id": 38,
+    "description": NaN,
+    "name": "Assistant Director"
+  },
+  {
+    "_id": 39,
+    "description": NaN,
+    "name": "Actress"
+  },
+  {
+    "_id": 40,
+    "description": NaN,
+    "name": "Director/Writer"
+  },
+  {
+    "_id": 41,
+    "description": NaN,
+    "name": "Cinematography"
+  },
+  {
+    "_id": 42,
+    "description": NaN,
+    "name": "Cinematopgraher"
+  },
+  {
+    "_id": 43,
+    "description": NaN,
+    "name": "Author"
+  },
+  {
+    "_id": 44,
+    "description": NaN,
+    "name": "Executive Producer"
+  },
+  {
+    "_id": 45,
+    "description": NaN,
+    "name": "DOP"
+  },
+  {
+    "_id": 46,
+    "description": NaN,
+    "name": "Co-Writer"
+  },
+  {
+    "_id": 47,
+    "description": NaN,
+    "name": "Fight Director"
+  },
+  {
+    "_id": 48,
+    "description": NaN,
+    "name": "Executive In-Charge of Production"
+  },
+  {
+    "_id": 49,
+    "description": NaN,
+    "name": "Co-writer / Producer"
+  },
+  {
+    "_id": 50,
+    "description": NaN,
+    "name": "Production Manager"
+  },
+  {
+    "_id": 51,
+    "description": NaN,
+    "name": "VFX"
+  },
+  {
+    "_id": 52,
+    "description": NaN,
+    "name": "Art Department"
+  },
+  {
+    "_id": 53,
+    "description": NaN,
+    "name": "Art Director"
+  },
+  {
+    "_id": 54,
+    "description": NaN,
+    "name": "Colorist"
+  },
+  {
+    "_id": 55,
+    "description": NaN,
+    "name": "Visual Effects"
+  },
+  {
+    "_id": 56,
+    "description": NaN,
+    "name": "Animation"
+  },
+  {
+    "_id": 57,
+    "description": NaN,
+    "name": "Characters Design"
+  },
+  {
+    "_id": 58,
+    "description": NaN,
+    "name": "Screenwritter"
+  },
+  {
+    "_id": 59,
+    "description": NaN,
+    "name": "Co-Director"
+  },
+  {
+    "_id": 60,
+    "description": NaN,
+    "name": "Associate Producer"
+  },
+  {
+    "_id": 61,
+    "description": NaN,
+    "name": "Development-Producer"
+  },
+  {
+    "_id": 62,
+    "description": NaN,
+    "name": "Line Producer"
+  },
+  {
+    "_id": 63,
+    "description": NaN,
+    "name": "VFX Supervisor"
+  },
+  {
+    "_id": 64,
+    "description": NaN,
+    "name": "Script Supervisor"
+  },
+  {
+    "_id": 65,
+    "description": NaN,
+    "name": "1st AD"
+  },
+  {
+    "_id": 66,
+    "description": NaN,
+    "name": "Grip"
+  },
+  {
+    "_id": 67,
+    "description": NaN,
+    "name": "BTS"
+  },
+  {
+    "_id": 68,
+    "description": NaN,
+    "name": "2nd AC"
+  },
+  {
+    "_id": 69,
+    "description": NaN,
+    "name": "1st AC"
+  },
+  {
+    "_id": 70,
+    "description": NaN,
+    "name": "Lighting Assist"
+  },
+  {
+    "_id": 71,
+    "description": NaN,
+    "name": "PA"
+  },
+  {
+    "_id": 72,
+    "description": NaN,
+    "name": "B-Cam Operator"
+  },
+  {
+    "_id": 73,
+    "description": NaN,
+    "name": "Sound Assist"
+  },
+  {
+    "_id": 74,
+    "description": NaN,
+    "name": "Co-Producer"
+  },
+  {
+    "_id": 75,
+    "description": NaN,
+    "name": "Co Producer"
+  },
+  {
+    "_id": 76,
+    "description": NaN,
+    "name": "Assistant Directors"
+  },
+  {
+    "_id": 77,
+    "description": NaN,
+    "name": "Singer"
+  },
+  {
+    "_id": 78,
+    "description": NaN,
+    "name": "Cameraman"
+  },
+  {
+    "_id": 79,
+    "description": NaN,
+    "name": "Photography"
+  },
+  {
+    "_id": 80,
+    "description": NaN,
+    "name": "Art Direction"
+  },
+  {
+    "_id": 81,
+    "description": NaN,
+    "name": "Video Editor"
+  },
+  {
+    "_id": 82,
+    "description": NaN,
+    "name": "Color"
+  },
+  {
+    "_id": 83,
+    "description": NaN,
+    "name": "Acting Director"
+  },
+  {
+    "_id": 85,
+    "description": "",
+    "name": "Drama Director"
+  },
+  {
+    "_id": 86,
+    "description": "",
+    "name": "Series Producer"
+  },
+  {
+    "_id": 87,
+    "description": "",
+    "name": "Drama Writer"
+  }
+]

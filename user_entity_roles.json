@@ -1,0 +1,262 @@
+{
+  "table": "user_entity_roles",
+  "row_count": 64,
+  "data": [
+    {
+      "user_entity_id": 1,
+      "roles": "USER"
+    },
+    {
+      "user_entity_id": 1,
+      "roles": "ADMIN"
+    },
+    {
+      "user_entity_id": 3,
+      "roles": "USER"
+    },
+    {
+      "user_entity_id": 2,
+      "roles": "USER"
+    },
+    {
+      "user_entity_id": 4,
+      "roles": "USER"
+    },
+    {
+      "user_entity_id": 5,
+      "roles": "USER"
+    },
+    {
+      "user_entity_id": 6,
+      "roles": "USER"
+    },
+    {
+      "user_entity_id": 7,
+      "roles": "USER"
+    },
+    {
+      "user_entity_id": 8,
+      "roles": "USER"
+    },
+    {
+      "user_entity_id": 9,
+      "roles": "USER"
+    },
+    {
+      "user_entity_id": 10,
+      "roles": "USER"
+    },
+    {
+      "user_entity_id": 11,
+      "roles": "USER"
+    },
+    {
+      "user_entity_id": 12,
+      "roles": "USER"
+    },
+    {
+      "user_entity_id": 13,
+      "roles": "USER"
+    },
+    {
+      "user_entity_id": 14,
+      "roles": "USER"
+    },
+    {
+      "user_entity_id": 15,
+      "roles": "USER"
+    },
+    {
+      "user_entity_id": 16,
+      "roles": "USER"
+    },
+    {
+      "user_entity_id": 17,
+      "roles": "USER"
+    },
+    {
+      "user_entity_id": 18,
+      "roles": "USER"
+    },
+    {
+      "user_entity_id": 19,
+      "roles": "USER"
+    },
+    {
+      "user_entity_id": 20,
+      "roles": "USER"
+    },
+    {
+      "user_entity_id": 21,
+      "roles": "USER"
+    },
+    {
+      "user_entity_id": 22,
+      "roles": "USER"
+    },
+    {
+      "user_entity_id": 23,
+      "roles": "USER"
+    },
+    {
+      "user_entity_id": 24,
+      "roles": "USER"
+    },
+    {
+      "user_entity_id": 25,
+      "roles": "USER"
+    },
+    {
+      "user_entity_id": 26,
+      "roles": "USER"
+    },
+    {
+      "user_entity_id": 27,
+      "roles": "USER"
+    },
+    {
+      "user_entity_id": 28,
+      "roles": "USER"
+    },
+    {
+      "user_entity_id": 29,
+      "roles": "USER"
+    },
+    {
+      "user_entity_id": 30,
+      "roles": "USER"
+    },
+    {
+      "user_entity_id": 31,
+      "roles": "USER"
+    },
+    {
+      "user_entity_id": 32,
+      "roles": "USER"
+    },
+    {
+      "user_entity_id": 33,
+      "roles": "USER"
+    },
+    {
+      "user_entity_id": 34,
+      "roles": "USER"
+    },
+    {
+      "user_entity_id": 35,
+      "roles": "USER"
+    },
+    {
+      "user_entity_id": 36,
+      "roles": "USER"
+    },
+    {
+      "user_entity_id": 37,
+      "roles": "USER"
+    },
+    {
+      "user_entity_id": 38,
+      "roles": "USER"
+    },
+    {
+      "user_entity_id": 39,
+      "roles": "USER"
+    },
+    {
+      "user_entity_id": 40,
+      "roles": "USER"
+    },
+    {
+      "user_entity_id": 41,
+      "roles": "USER"
+    },
+    {
+      "user_entity_id": 42,
+      "roles": "USER"
+    },
+    {
+      "user_entity_id": 43,
+      "roles": "USER"
+    },
+    {
+      "user_entity_id": 44,
+      "roles": "USER"
+    },
+    {
+      "user_entity_id": 45,
+      "roles": "USER"
+    },
+    {
+      "user_entity_id": 46,
+      "roles": "USER"
+    },
+    {
+      "user_entity_id": 47,
+      "roles": "USER"
+    },
+    {
+      "user_entity_id": 48,
+      "roles": "USER"
+    },
+    {
+      "user_entity_id": 49,
+      "roles": "USER"
+    },
+    {
+      "user_entity_id": 50,
+      "roles": "USER"
+    },
+    {
+      "user_entity_id": 51,
+      "roles": "USER"
+    },
+    {
+      "user_entity_id": 52,
+      "roles": "USER"
+    },
+    {
+      "user_entity_id": 53,
+      "roles": "USER"
+    },
+    {
+      "user_entity_id": 54,
+      "roles": "USER"
+    },
+    {
+      "user_entity_id": 55,
+      "roles": "USER"
+    },
+    {
+      "user_entity_id": 56,
+      "roles": "USER"
+    },
+    {
+      "user_entity_id": 57,
+      "roles": "USER"
+    },
+    {
+      "user_entity_id": 58,
+      "roles": "USER"
+    },
+    {
+      "user_entity_id": 59,
+      "roles": "USER"
+    },
+    {
+      "user_entity_id": 60,
+      "roles": "USER"
+    },
+    {
+      "user_entity_id": 61,
+      "roles": "USER"
+    },
+    {
+      "user_entity_id": 62,
+      "roles": "USER"
+    },
+    {
+      "user_entity_id": 63,
+      "roles": "USER"
+    }
+  ]
+}

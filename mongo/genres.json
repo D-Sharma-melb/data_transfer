@@ -1,0 +1,274 @@
+[
+  {
+    "_id": 1,
+    "name": "Feature"
+  },
+  {
+    "_id": 2,
+    "name": "Docudrama"
+  },
+  {
+    "_id": 3,
+    "name": "Biography"
+  },
+  {
+    "_id": 4,
+    "name": "Music"
+  },
+  {
+    "_id": 5,
+    "name": "Drama"
+  },
+  {
+    "_id": 6,
+    "name": "Action"
+  },
+  {
+    "_id": 7,
+    "name": "Short"
+  },
+  {
+    "_id": 8,
+    "name": "Indian"
+  },
+  {
+    "_id": 9,
+    "name": "Crime Thriller"
+  },
+  {
+    "_id": 10,
+    "name": "Thriller"
+  },
+  {
+    "_id": 11,
+    "name": "Crime"
+  },
+  {
+    "_id": 12,
+    "name": "TV Series"
+  },
+  {
+    "_id": 13,
+    "name": "Horror"
+  },
+  {
+    "_id": 14,
+    "name": "Web Series OTT"
+  },
+  {
+    "_id": 15,
+    "name": "Fantasy Epic"
+  },
+  {
+    "_id": 16,
+    "name": "Costume Drama"
+  },
+  {
+    "_id": 17,
+    "name": "Musical"
+  },
+  {
+    "_id": 18,
+    "name": "Mystery"
+  },
+  {
+    "_id": 19,
+    "name": "Comedy"
+  },
+  {
+    "_id": 20,
+    "name": "Identity"
+  },
+  {
+    "_id": 21,
+    "name": "Health"
+  },
+  {
+    "_id": 22,
+    "name": "Lifestyle"
+  },
+  {
+    "_id": 23,
+    "name": "Sports"
+  },
+  {
+    "_id": 24,
+    "name": "Culture"
+  },
+  {
+    "_id": 25,
+    "name": "Medicine"
+  },
+  {
+    "_id": 26,
+    "name": "Beauty"
+  },
+  {
+    "_id": 27,
+    "name": "Fashion"
+  },
+  {
+    "_id": 28,
+    "name": "Western"
+  },
+  {
+    "_id": 29,
+    "name": "Animation"
+  },
+  {
+    "_id": 30,
+    "name": "Fantasy"
+  },
+  {
+    "_id": 31,
+    "name": "Sci-Fi"
+  },
+  {
+    "_id": 32,
+    "name": "Documentary"
+  },
+  {
+    "_id": 33,
+    "name": "True Crime"
+  },
+  {
+    "_id": 34,
+    "name": "Mockumentary"
+  },
+  {
+    "_id": 35,
+    "name": "Satire"
+  },
+  {
+    "_id": 36,
+    "name": "Adventure"
+  },
+  {
+    "_id": 37,
+    "name": "Environmental"
+  },
+  {
+    "_id": 38,
+    "name": "Slice of Life"
+  },
+  {
+    "_id": 39,
+    "name": "Coming of Age"
+  },
+  {
+    "_id": 40,
+    "name": "Inspirational"
+  },
+  {
+    "_id": 41,
+    "name": "Romance"
+  },
+  {
+    "_id": 42,
+    "name": "Supernatural Fantasy"
+  },
+  {
+    "_id": 43,
+    "name": "Martial Arts"
+  },
+  {
+    "_id": 44,
+    "name": "Philosophical"
+  },
+  {
+    "_id": 45,
+    "name": "Psychological"
+  },
+  {
+    "_id": 46,
+    "name": "Independent"
+  },
+  {
+    "_id": 47,
+    "name": "Student"
+  },
+  {
+    "_id": 48,
+    "name": "Conspiracy Thriller"
+  },
+  {
+    "_id": 49,
+    "name": "Family"
+  },
+  {
+    "_id": 50,
+    "name": "Short Film"
+  },
+  {
+    "_id": 51,
+    "name": "Teen Drama"
+  },
+  {
+    "_id": 52,
+    "name": "Dark Comedy"
+  },
+  {
+    "_id": 53,
+    "name": "Period Drama"
+  },
+  {
+    "_id": 54,
+    "name": "Family drama"
+  },
+  {
+    "_id": 55,
+    "name": "History"
+  },
+  {
+    "_id": 56,
+    "name": "Experimental"
+  },
+  {
+    "_id": 57,
+    "name": "Surreal"
+  },
+  {
+    "_id": 58,
+    "name": "Poetry"
+  },
+  {
+    "_id": 59,
+    "name": "Romantic Comedy"
+  },
+  {
+    "_id": 60,
+    "name": "Psychological drama"
+  },
+  {
+    "_id": 61,
+    "name": "Supernatural"
+  },
+  {
+    "_id": 62,
+    "name": "Emotional Drama"
+  },
+  {
+    "_id": 63,
+    "name": "Historical"
+  },
+  {
+    "_id": 64,
+    "name": "Disability"
+  },
+  {
+    "_id": 65,
+    "name": "Uplifting"
+  },
+  {
+    "_id": 66,
+    "name": "Youth Narrative"
+  },
+  {
+    "_id": 67,
+    "name": "Human Rights"
+  },
+  {
+    "_id": 68,
+    "name": "Children"
+  }
+]

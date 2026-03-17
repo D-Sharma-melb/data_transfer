@@ -1,0 +1,780 @@
+{
+  "table": "crew_roles",
+  "row_count": 86,
+  "data": [
+    {
+      "id": 1,
+      "created_at": "2025-10-01T13:11:54.867957+00:00",
+      "created_by_id": 0,
+      "updated_at": "2025-10-01T13:11:54.867957+00:00",
+      "updated_by_id": 0,
+      "description": NaN,
+      "name": "Director"
+    },
+    {
+      "id": 2,
+      "created_at": "2025-10-01T13:11:55.004383+00:00",
+      "created_by_id": 0,
+      "updated_at": "2025-10-01T13:11:55.004383+00:00",
+      "updated_by_id": 0,
+      "description": NaN,
+      "name": "Writer"
+    },
+    {
+      "id": 3,
+      "created_at": "2025-10-01T13:11:55.084639+00:00",
+      "created_by_id": 0,
+      "updated_at": "2025-10-01T13:11:55.084639+00:00",
+      "updated_by_id": 0,
+      "description": NaN,
+      "name": "Key Cast"
+    },
+    {
+      "id": 4,
+      "created_at": "2025-10-01T13:11:55.413948+00:00",
+      "created_by_id": 0,
+      "updated_at": "2025-10-01T13:11:55.413948+00:00",
+      "updated_by_id": 0,
+      "description": NaN,
+      "name": "Producer"
+    },
+    {
+      "id": 5,
+      "created_at": "2025-10-01T13:11:55.985070+00:00",
+      "created_by_id": 0,
+      "updated_at": "2025-10-01T13:11:55.985070+00:00",
+      "updated_by_id": 0,
+      "description": NaN,
+      "name": "Screenwriter"
+    },
+    {
+      "id": 6,
+      "created_at": "2025-10-01T13:11:56.094813+00:00",
+      "created_by_id": 0,
+      "updated_at": "2025-10-01T13:11:56.094813+00:00",
+      "updated_by_id": 0,
+      "description": NaN,
+      "name": "Lead Actor"
+    },
+    {
+      "id": 7,
+      "created_at": "2025-10-01T13:11:56.299993+00:00",
+      "created_by_id": 0,
+      "updated_at": "2025-10-01T13:11:56.299993+00:00",
+      "updated_by_id": 0,
+      "description": NaN,
+      "name": "Supporting Actor"
+    },
+    {
+      "id": 8,
+      "created_at": "2025-10-01T13:11:56.422352+00:00",
+      "created_by_id": 0,
+      "updated_at": "2025-10-01T13:11:56.422352+00:00",
+      "updated_by_id": 0,
+      "description": NaN,
+      "name": "Cinematographer"
+    },
+    {
+      "id": 9,
+      "created_at": "2025-10-01T13:11:56.539488+00:00",
+      "created_by_id": 0,
+      "updated_at": "2025-10-01T13:11:56.539488+00:00",
+      "updated_by_id": 0,
+      "description": NaN,
+      "name": "Editor"
+    },
+    {
+      "id": 10,
+      "created_at": "2025-10-01T13:11:56.743092+00:00",
+      "created_by_id": 0,
+      "updated_at": "2025-10-01T13:11:56.743092+00:00",
+      "updated_by_id": 0,
+      "description": NaN,
+      "name": "Production Designer"
+    },
+    {
+      "id": 11,
+      "created_at": "2025-10-01T13:11:58.519909+00:00",
+      "created_by_id": 0,
+      "updated_at": "2025-10-01T13:11:58.519909+00:00",
+      "updated_by_id": 0,
+      "description": NaN,
+      "name": "Production Design"
+    },
+    {
+      "id": 12,
+      "created_at": "2025-10-01T13:11:58.636215+00:00",
+      "created_by_id": 0,
+      "updated_at": "2025-10-01T13:11:58.636215+00:00",
+      "updated_by_id": 0,
+      "description": NaN,
+      "name": "First Assistant Director"
+    },
+    {
+      "id": 13,
+      "created_at": "2025-10-01T13:11:58.754296+00:00",
+      "created_by_id": 0,
+      "updated_at": "2025-10-01T13:11:58.754296+00:00",
+      "updated_by_id": 0,
+      "description": NaN,
+      "name": "Sound Design"
+    },
+    {
+      "id": 14,
+      "created_at": "2025-10-01T13:11:58.870798+00:00",
+      "created_by_id": 0,
+      "updated_at": "2025-10-01T13:11:58.870798+00:00",
+      "updated_by_id": 0,
+      "description": NaN,
+      "name": "Sound Recordist"
+    },
+    {
+      "id": 15,
+      "created_at": "2025-10-01T13:11:58.993016+00:00",
+      "created_by_id": 0,
+      "updated_at": "2025-10-01T13:11:58.993016+00:00",
+      "updated_by_id": 0,
+      "description": NaN,
+      "name": "Colourist"
+    },
+    {
+      "id": 16,
+      "created_at": "2025-10-01T13:11:59.126077+00:00",
+      "created_by_id": 0,
+      "updated_at": "2025-10-01T13:11:59.126077+00:00",
+      "updated_by_id": 0,
+      "description": NaN,
+      "name": "Gaffer"
+    },
+    {
+      "id": 17,
+      "created_at": "2025-10-01T13:11:59.249057+00:00",
+      "created_by_id": 0,
+      "updated_at": "2025-10-01T13:11:59.249057+00:00",
+      "updated_by_id": 0,
+      "description": NaN,
+      "name": "First Assistant Camera"
+    },
+    {
+      "id": 18,
+      "created_at": "2025-10-01T13:11:59.366261+00:00",
+      "created_by_id": 0,
+      "updated_at": "2025-10-01T13:11:59.366261+00:00",
+      "updated_by_id": 0,
+      "description": NaN,
+      "name": "Second Assistant Camera"
+    },
+    {
+      "id": 19,
+      "created_at": "2025-10-01T13:11:59.486265+00:00",
+      "created_by_id": 0,
+      "updated_at": "2025-10-01T13:11:59.486265+00:00",
+      "updated_by_id": 0,
+      "description": NaN,
+      "name": "LX Assistant"
+    },
+    {
+      "id": 20,
+      "created_at": "2025-10-01T13:11:59.595834+00:00",
+      "created_by_id": 0,
+      "updated_at": "2025-10-01T13:11:59.595834+00:00",
+      "updated_by_id": 0,
+      "description": NaN,
+      "name": "Title Design"
+    },
+    {
+      "id": 21,
+      "created_at": "2025-10-01T13:11:59.704383+00:00",
+      "created_by_id": 0,
+      "updated_at": "2025-10-01T13:11:59.704383+00:00",
+      "updated_by_id": 0,
+      "description": NaN,
+      "name": "Wardrobe"
+    },
+    {
+      "id": 22,
+      "created_at": "2025-10-01T13:12:02.993829+00:00",
+      "created_by_id": 0,
+      "updated_at": "2025-10-01T13:12:02.993829+00:00",
+      "updated_by_id": 0,
+      "description": NaN,
+      "name": "Music Composer"
+    },
+    {
+      "id": 23,
+      "created_at": "2025-10-01T13:12:06.040001+00:00",
+      "created_by_id": 0,
+      "updated_at": "2025-10-01T13:12:06.040001+00:00",
+      "updated_by_id": 0,
+      "description": NaN,
+      "name": "Poducer"
+    },
+    {
+      "id": 24,
+      "created_at": "2025-10-01T13:12:10.570524+00:00",
+      "created_by_id": 0,
+      "updated_at": "2025-10-01T13:12:10.570524+00:00",
+      "updated_by_id": 0,
+      "description": NaN,
+      "name": "Location Management"
+    },
+    {
+      "id": 25,
+      "created_at": "2025-10-01T13:12:10.918190+00:00",
+      "created_by_id": 0,
+      "updated_at": "2025-10-01T13:12:10.918190+00:00",
+      "updated_by_id": 0,
+      "description": NaN,
+      "name": "Actor"
+    },
+    {
+      "id": 26,
+      "created_at": "2025-10-01T13:12:12.822616+00:00",
+      "created_by_id": 0,
+      "updated_at": "2025-10-01T13:12:12.822616+00:00",
+      "updated_by_id": 0,
+      "description": NaN,
+      "name": "Composer"
+    },
+    {
+      "id": 27,
+      "created_at": "2025-10-01T13:12:13.358597+00:00",
+      "created_by_id": 0,
+      "updated_at": "2025-10-01T13:12:13.358597+00:00",
+      "updated_by_id": 0,
+      "description": NaN,
+      "name": "Director of Photography"
+    },
+    {
+      "id": 28,
+      "created_at": "2025-10-01T13:12:13.603468+00:00",
+      "created_by_id": 0,
+      "updated_at": "2025-10-01T13:12:13.603468+00:00",
+      "updated_by_id": 0,
+      "description": NaN,
+      "name": "Data Wrangler"
+    },
+    {
+      "id": 29,
+      "created_at": "2025-10-01T13:12:13.701460+00:00",
+      "created_by_id": 0,
+      "updated_at": "2025-10-01T13:12:13.701460+00:00",
+      "updated_by_id": 0,
+      "description": NaN,
+      "name": "Music Producer"
+    },
+    {
+      "id": 30,
+      "created_at": "2025-10-01T13:12:13.912216+00:00",
+      "created_by_id": 0,
+      "updated_at": "2025-10-01T13:12:13.912216+00:00",
+      "updated_by_id": 0,
+      "description": NaN,
+      "name": "1st Assistant Director"
+    },
+    {
+      "id": 31,
+      "created_at": "2025-10-01T13:12:14.113888+00:00",
+      "created_by_id": 0,
+      "updated_at": "2025-10-01T13:12:14.113888+00:00",
+      "updated_by_id": 0,
+      "description": NaN,
+      "name": "Head of Art Department"
+    },
+    {
+      "id": 32,
+      "created_at": "2025-10-01T13:12:14.233228+00:00",
+      "created_by_id": 0,
+      "updated_at": "2025-10-01T13:12:14.233228+00:00",
+      "updated_by_id": 0,
+      "description": NaN,
+      "name": "2nd Assistant Camera"
+    },
+    {
+      "id": 33,
+      "created_at": "2025-10-01T13:12:14.692013+00:00",
+      "created_by_id": 0,
+      "updated_at": "2025-10-01T13:12:14.692013+00:00",
+      "updated_by_id": 0,
+      "description": NaN,
+      "name": "SFX Makeup"
+    },
+    {
+      "id": 34,
+      "created_at": "2025-10-01T13:12:14.895747+00:00",
+      "created_by_id": 0,
+      "updated_at": "2025-10-01T13:12:14.895747+00:00",
+      "updated_by_id": 0,
+      "description": NaN,
+      "name": "Boom Operator"
+    },
+    {
+      "id": 35,
+      "created_at": "2025-10-01T13:12:15.103761+00:00",
+      "created_by_id": 0,
+      "updated_at": "2025-10-01T13:12:15.103761+00:00",
+      "updated_by_id": 0,
+      "description": NaN,
+      "name": "Sound Designer"
+    },
+    {
+      "id": 36,
+      "created_at": "2025-10-01T13:12:15.224600+00:00",
+      "created_by_id": 0,
+      "updated_at": "2025-10-01T13:12:15.224600+00:00",
+      "updated_by_id": 0,
+      "description": NaN,
+      "name": "Behind the Scenes"
+    },
+    {
+      "id": 37,
+      "created_at": "2025-10-01T13:12:15.616120+00:00",
+      "created_by_id": 0,
+      "updated_at": "2025-10-01T13:12:15.616120+00:00",
+      "updated_by_id": 0,
+      "description": NaN,
+      "name": "Continuity"
+    },
+    {
+      "id": 38,
+      "created_at": "2025-10-01T13:12:19.134875+00:00",
+      "created_by_id": 0,
+      "updated_at": "2025-10-01T13:12:19.134875+00:00",
+      "updated_by_id": 0,
+      "description": NaN,
+      "name": "Assistant Director"
+    },
+    {
+      "id": 39,
+      "created_at": "2025-10-01T13:12:32.483851+00:00",
+      "created_by_id": 0,
+      "updated_at": "2025-10-01T13:12:32.483851+00:00",
+      "updated_by_id": 0,
+      "description": NaN,
+      "name": "Actress"
+    },
+    {
+      "id": 40,
+      "created_at": "2025-10-01T13:12:32.862506+00:00",
+      "created_by_id": 0,
+      "updated_at": "2025-10-01T13:12:32.862506+00:00",
+      "updated_by_id": 0,
+      "description": NaN,
+      "name": "Director/Writer"
+    },
+    {
+      "id": 41,
+      "created_at": "2025-10-01T13:12:36.202263+00:00",
+      "created_by_id": 0,
+      "updated_at": "2025-10-01T13:12:36.202263+00:00",
+      "updated_by_id": 0,
+      "description": NaN,
+      "name": "Cinematography"
+    },
+    {
+      "id": 42,
+      "created_at": "2025-10-01T13:12:37.693724+00:00",
+      "created_by_id": 0,
+      "updated_at": "2025-10-01T13:12:37.693724+00:00",
+      "updated_by_id": 0,
+      "description": NaN,
+      "name": "Cinematopgraher"
+    },
+    {
+      "id": 43,
+      "created_at": "2025-10-01T13:12:38.744283+00:00",
+      "created_by_id": 0,
+      "updated_at": "2025-10-01T13:12:38.744283+00:00",
+      "updated_by_id": 0,
+      "description": NaN,
+      "name": "Author"
+    },
+    {
+      "id": 44,
+      "created_at": "2025-10-01T13:12:45.717636+00:00",
+      "created_by_id": 0,
+      "updated_at": "2025-10-01T13:12:45.717636+00:00",
+      "updated_by_id": 0,
+      "description": NaN,
+      "name": "Executive Producer"
+    },
+    {
+      "id": 45,
+      "created_at": "2025-10-01T13:12:46.344552+00:00",
+      "created_by_id": 0,
+      "updated_at": "2025-10-01T13:12:46.344552+00:00",
+      "updated_by_id": 0,
+      "description": NaN,
+      "name": "DOP"
+    },
+    {
+      "id": 46,
+      "created_at": "2025-10-01T13:12:57.276438+00:00",
+      "created_by_id": 0,
+      "updated_at": "2025-10-01T13:12:57.276438+00:00",
+      "updated_by_id": 0,
+      "description": NaN,
+      "name": "Co-Writer"
+    },
+    {
+      "id": 47,
+      "created_at": "2025-10-01T13:12:58.040251+00:00",
+      "created_by_id": 0,
+      "updated_at": "2025-10-01T13:12:58.040251+00:00",
+      "updated_by_id": 0,
+      "description": NaN,
+      "name": "Fight Director"
+    },
+    {
+      "id": 48,
+      "created_at": "2025-10-01T13:12:58.163173+00:00",
+      "created_by_id": 0,
+      "updated_at": "2025-10-01T13:12:58.163173+00:00",
+      "updated_by_id": 0,
+      "description": NaN,
+      "name": "Executive In-Charge of Production"
+    },
+    {
+      "id": 49,
+      "created_at": "2025-10-01T13:12:58.286048+00:00",
+      "created_by_id": 0,
+      "updated_at": "2025-10-01T13:12:58.286048+00:00",
+      "updated_by_id": 0,
+      "description": NaN,
+      "name": "Co-writer / Producer"
+    },
+    {
+      "id": 50,
+      "created_at": "2025-10-01T13:13:04.870065+00:00",
+      "created_by_id": 0,
+      "updated_at": "2025-10-01T13:13:04.870065+00:00",
+      "updated_by_id": 0,
+      "description": NaN,
+      "name": "Production Manager"
+    },
+    {
+      "id": 51,
+      "created_at": "2025-10-01T13:13:07.658814+00:00",
+      "created_by_id": 0,
+      "updated_at": "2025-10-01T13:13:07.658814+00:00",
+      "updated_by_id": 0,
+      "description": NaN,
+      "name": "VFX"
+    },
+    {
+      "id": 52,
+      "created_at": "2025-10-01T13:13:33.659763+00:00",
+      "created_by_id": 0,
+      "updated_at": "2025-10-01T13:13:33.659763+00:00",
+      "updated_by_id": 0,
+      "description": NaN,
+      "name": "Art Department"
+    },
+    {
+      "id": 53,
+      "created_at": "2025-10-01T13:13:38.381314+00:00",
+      "created_by_id": 0,
+      "updated_at": "2025-10-01T13:13:38.381314+00:00",
+      "updated_by_id": 0,
+      "description": NaN,
+      "name": "Art Director"
+    },
+    {
+      "id": 54,
+      "created_at": "2025-10-01T13:13:38.521693+00:00",
+      "created_by_id": 0,
+      "updated_at": "2025-10-01T13:13:38.521693+00:00",
+      "updated_by_id": 0,
+      "description": NaN,
+      "name": "Colorist"
+    },
+    {
+      "id": 55,
+      "created_at": "2025-10-01T13:13:47.617855+00:00",
+      "created_by_id": 0,
+      "updated_at": "2025-10-01T13:13:47.617855+00:00",
+      "updated_by_id": 0,
+      "description": NaN,
+      "name": "Visual Effects"
+    },
+    {
+      "id": 56,
+      "created_at": "2025-10-01T13:13:53.708404+00:00",
+      "created_by_id": 0,
+      "updated_at": "2025-10-01T13:13:53.708404+00:00",
+      "updated_by_id": 0,
+      "description": NaN,
+      "name": "Animation"
+    },
+    {
+      "id": 57,
+      "created_at": "2025-10-01T13:13:53.760896+00:00",
+      "created_by_id": 0,
+      "updated_at": "2025-10-01T13:13:53.760896+00:00",
+      "updated_by_id": 0,
+      "description": NaN,
+      "name": "Characters Design"
+    },
+    {
+      "id": 58,
+      "created_at": "2025-10-01T13:14:10.503173+00:00",
+      "created_by_id": 0,
+      "updated_at": "2025-10-01T13:14:10.503173+00:00",
+      "updated_by_id": 0,
+      "description": NaN,
+      "name": "Screenwritter"
+    },
+    {
+      "id": 59,
+      "created_at": "2025-10-01T13:14:17.194110+00:00",
+      "created_by_id": 0,
+      "updated_at": "2025-10-01T13:14:17.194110+00:00",
+      "updated_by_id": 0,
+      "description": NaN,
+      "name": "Co-Director"
+    },
+    {
+      "id": 60,
+      "created_at": "2025-10-01T13:14:17.736114+00:00",
+      "created_by_id": 0,
+      "updated_at": "2025-10-01T13:14:17.736114+00:00",
+      "updated_by_id": 0,
+      "description": NaN,
+      "name": "Associate Producer"
+    },
+    {
+      "id": 61,
+      "created_at": "2025-10-01T13:14:17.875645+00:00",
+      "created_by_id": 0,
+      "updated_at": "2025-10-01T13:14:17.875645+00:00",
+      "updated_by_id": 0,
+      "description": NaN,
+      "name": "Development-Producer"
+    },
+    {
+      "id": 62,
+      "created_at": "2025-10-01T13:14:18.015876+00:00",
+      "created_by_id": 0,
+      "updated_at": "2025-10-01T13:14:18.015876+00:00",
+      "updated_by_id": 0,
+      "description": NaN,
+      "name": "Line Producer"
+    },
+    {
+      "id": 63,
+      "created_at": "2025-10-01T13:15:00.179136+00:00",
+      "created_by_id": 0,
+      "updated_at": "2025-10-01T13:15:00.179136+00:00",
+      "updated_by_id": 0,
+      "description": NaN,
+      "name": "VFX Supervisor"
+    },
+    {
+      "id": 64,
+      "created_at": "2025-10-01T13:15:00.607438+00:00",
+      "created_by_id": 0,
+      "updated_at": "2025-10-01T13:15:00.607438+00:00",
+      "updated_by_id": 0,
+      "description": NaN,
+      "name": "Script Supervisor"
+    },
+    {
+      "id": 65,
+      "created_at": "2025-10-01T13:15:00.833851+00:00",
+      "created_by_id": 0,
+      "updated_at": "2025-10-01T13:15:00.833851+00:00",
+      "updated_by_id": 0,
+      "description": NaN,
+      "name": "1st AD"
+    },
+    {
+      "id": 66,
+      "created_at": "2025-10-01T13:15:01.083282+00:00",
+      "created_by_id": 0,
+      "updated_at": "2025-10-01T13:15:01.083282+00:00",
+      "updated_by_id": 0,
+      "description": NaN,
+      "name": "Grip"
+    },
+    {
+      "id": 67,
+      "created_at": "2025-10-01T13:15:01.553898+00:00",
+      "created_by_id": 0,
+      "updated_at": "2025-10-01T13:15:01.553898+00:00",
+      "updated_by_id": 0,
+      "description": NaN,
+      "name": "BTS"
+    },
+    {
+      "id": 68,
+      "created_at": "2025-10-01T13:15:01.985575+00:00",
+      "created_by_id": 0,
+      "updated_at": "2025-10-01T13:15:01.985575+00:00",
+      "updated_by_id": 0,
+      "description": NaN,
+      "name": "2nd AC"
+    },
+    {
+      "id": 69,
+      "created_at": "2025-10-01T13:15:02.223441+00:00",
+      "created_by_id": 0,
+      "updated_at": "2025-10-01T13:15:02.223441+00:00",
+      "updated_by_id": 0,
+      "description": NaN,
+      "name": "1st AC"
+    },
+    {
+      "id": 70,
+      "created_at": "2025-10-01T13:15:02.667288+00:00",
+      "created_by_id": 0,
+      "updated_at": "2025-10-01T13:15:02.667288+00:00",
+      "updated_by_id": 0,
+      "description": NaN,
+      "name": "Lighting Assist"
+    },
+    {
+      "id": 71,
+      "created_at": "2025-10-01T13:15:03.210374+00:00",
+      "created_by_id": 0,
+      "updated_at": "2025-10-01T13:15:03.210374+00:00",
+      "updated_by_id": 0,
+      "description": NaN,
+      "name": "PA"
+    },
+    {
+      "id": 72,
+      "created_at": "2025-10-01T13:15:03.791730+00:00",
+      "created_by_id": 0,
+      "updated_at": "2025-10-01T13:15:03.791730+00:00",
+      "updated_by_id": 0,
+      "description": NaN,
+      "name": "B-Cam Operator"
+    },
+    {
+      "id": 73,
+      "created_at": "2025-10-01T13:15:04.224700+00:00",
+      "created_by_id": 0,
+      "updated_at": "2025-10-01T13:15:04.224700+00:00",
+      "updated_by_id": 0,
+      "description": NaN,
+      "name": "Sound Assist"
+    },
+    {
+      "id": 74,
+      "created_at": "2025-10-01T13:15:07.967091+00:00",
+      "created_by_id": 0,
+      "updated_at": "2025-10-01T13:15:07.967091+00:00",
+      "updated_by_id": 0,
+      "description": NaN,
+      "name": "Co-Producer"
+    },
+    {
+      "id": 75,
+      "created_at": "2025-10-01T13:15:12.566400+00:00",
+      "created_by_id": 0,
+      "updated_at": "2025-10-01T13:15:12.566400+00:00",
+      "updated_by_id": 0,
+      "description": NaN,
+      "name": "Co Producer"
+    },
+    {
+      "id": 76,
+      "created_at": "2025-10-01T13:15:14.583072+00:00",
+      "created_by_id": 0,
+      "updated_at": "2025-10-01T13:15:14.583072+00:00",
+      "updated_by_id": 0,
+      "description": NaN,
+      "name": "Assistant Directors"
+    },
+    {
+      "id": 77,
+      "created_at": "2025-10-01T13:15:14.885372+00:00",
+      "created_by_id": 0,
+      "updated_at": "2025-10-01T13:15:14.885372+00:00",
+      "updated_by_id": 0,
+      "description": NaN,
+      "name": "Singer"
+    },
+    {
+      "id": 78,
+      "created_at": "2025-10-01T13:15:25.299430+00:00",
+      "created_by_id": 0,
+      "updated_at": "2025-10-01T13:15:25.299430+00:00",
+      "updated_by_id": 0,
+      "description": NaN,
+      "name": "Cameraman"
+    },
+    {
+      "id": 79,
+      "created_at": "2025-10-01T13:15:25.476128+00:00",
+      "created_by_id": 0,
+      "updated_at": "2025-10-01T13:15:25.476128+00:00",
+      "updated_by_id": 0,
+      "description": NaN,
+      "name": "Photography"
+    },
+    {
+      "id": 80,
+      "created_at": "2025-10-01T13:15:25.749471+00:00",
+      "created_by_id": 0,
+      "updated_at": "2025-10-01T13:15:25.749471+00:00",
+      "updated_by_id": 0,
+      "description": NaN,
+      "name": "Art Direction"
+    },
+    {
+      "id": 81,
+      "created_at": "2025-10-01T13:15:26.034533+00:00",
+      "created_by_id": 0,
+      "updated_at": "2025-10-01T13:15:26.034533+00:00",
+      "updated_by_id": 0,
+      "description": NaN,
+      "name": "Video Editor"
+    },
+    {
+      "id": 82,
+      "created_at": "2025-10-01T13:15:26.201792+00:00",
+      "created_by_id": 0,
+      "updated_at": "2025-10-01T13:15:26.201792+00:00",
+      "updated_by_id": 0,
+      "description": NaN,
+      "name": "Color"
+    },
+    {
+      "id": 83,
+      "created_at": "2025-10-01T13:15:26.356110+00:00",
+      "created_by_id": 0,
+      "updated_at": "2025-10-01T13:15:26.356110+00:00",
+      "updated_by_id": 0,
+      "description": NaN,
+      "name": "Acting Director"
+    },
+    {
+      "id": 85,
+      "created_at": "2025-11-21T04:21:06.074572+00:00",
+      "created_by_id": 1,
+      "updated_at": "2025-11-21T04:21:06.074572+00:00",
+      "updated_by_id": 1,
+      "description": "",
+      "name": "Drama Director"
+    },
+    {
+      "id": 86,
+      "created_at": "2025-11-21T04:21:14.706023+00:00",
+      "created_by_id": 1,
+      "updated_at": "2025-11-21T04:21:14.706023+00:00",
+      "updated_by_id": 1,
+      "description": "",
+      "name": "Series Producer"
+    },
+    {
+      "id": 87,
+      "created_at": "2025-11-21T04:21:21.706274+00:00",
+      "created_by_id": 1,
+      "updated_at": "2025-11-21T04:21:21.706274+00:00",
+      "updated_by_id": 1,
+      "description": "",
+      "name": "Drama Writer"
+    }
+  ]
+}

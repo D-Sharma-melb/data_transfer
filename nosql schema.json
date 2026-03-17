@@ -1,0 +1,973 @@
+{
+  "collections": {
+    "test.awardcategories": {
+      "ns": "test.awardcategories",
+      "jsonSchema": {
+        "bsonType": "object",
+        "required": [
+          "_id",
+          "__v",
+          "description",
+          "name"
+        ],
+        "properties": {
+          "_id": {
+            "bsonType": "objectId"
+          },
+          "__v": {
+            "bsonType": "int"
+          },
+          "description": {
+            "bsonType": "string"
+          },
+          "name": {
+            "bsonType": "string"
+          }
+        }
+      }
+    },
+    "test.contenttypes": {
+      "ns": "test.contenttypes",
+      "jsonSchema": {
+        "bsonType": "object",
+        "required": [
+          "_id",
+          "__v",
+          "description",
+          "name"
+        ],
+        "properties": {
+          "_id": {
+            "bsonType": "objectId"
+          },
+          "__v": {
+            "bsonType": "int"
+          },
+          "description": {
+            "bsonType": "string"
+          },
+          "name": {
+            "bsonType": "string"
+          }
+        }
+      }
+    },
+    "test.countries": {
+      "ns": "test.countries",
+      "jsonSchema": {
+        "bsonType": "object",
+        "required": [
+          "_id",
+          "name"
+        ],
+        "properties": {
+          "_id": {
+            "bsonType": "objectId"
+          },
+          "__v": {
+            "bsonType": "int"
+          },
+          "description": {
+            "bsonType": "string"
+          },
+          "name": {
+            "bsonType": "string"
+          }
+        }
+      }
+    },
+    "test.crewassignments": {
+      "ns": "test.crewassignments",
+      "jsonSchema": {
+        "bsonType": "object",
+        "required": [
+          "_id",
+          "__v",
+          "crewMemberId",
+          "crewRoleId",
+          "submissionId"
+        ],
+        "properties": {
+          "_id": {
+            "bsonType": "objectId"
+          },
+          "__v": {
+            "bsonType": "int"
+          },
+          "crewMemberId": {
+            "bsonType": "objectId"
+          },
+          "crewRoleId": {
+            "bsonType": "objectId"
+          },
+          "submissionId": {
+            "bsonType": "objectId"
+          }
+        }
+      }
+    },
+    "test.crewmembers": {
+      "ns": "test.crewmembers",
+      "jsonSchema": {
+        "bsonType": "object",
+        "required": [
+          "_id",
+          "__v",
+          "biography",
+          "description",
+          "instagramUrl",
+          "name",
+          "profilePicture"
+        ],
+        "properties": {
+          "_id": {
+            "bsonType": "objectId"
+          },
+          "__v": {
+            "bsonType": "int"
+          },
+          "biography": {
+            "bsonType": "string"
+          },
+          "description": {
+            "bsonType": "string"
+          },
+          "instagramUrl": {
+            "bsonType": "string"
+          },
+          "name": {
+            "bsonType": "string"
+          },
+          "profilePicture": {
+            "bsonType": "string"
+          }
+        }
+      }
+    },
+    "test.crewroles": {
+      "ns": "test.crewroles",
+      "jsonSchema": {
+        "bsonType": "object",
+        "required": [
+          "_id",
+          "__v",
+          "description",
+          "name"
+        ],
+        "properties": {
+          "_id": {
+            "bsonType": "objectId"
+          },
+          "__v": {
+            "bsonType": "int"
+          },
+          "description": {
+            "bsonType": "string"
+          },
+          "name": {
+            "bsonType": "string"
+          }
+        }
+      }
+    },
+    "test.filmenquiries": {
+      "ns": "test.filmenquiries",
+      "jsonSchema": {
+        "bsonType": "object",
+        "required": [
+          "_id",
+          "__v",
+          "contentType",
+          "country",
+          "createdAt",
+          "distributor",
+          "email",
+          "genreIds",
+          "language",
+          "name",
+          "productionHouse",
+          "releaseDate",
+          "role",
+          "synopsis",
+          "title",
+          "trailerUrl",
+          "updatedAt"
+        ],
+        "properties": {
+          "_id": {
+            "bsonType": "objectId"
+          },
+          "__v": {
+            "bsonType": "int"
+          },
+          "contentType": {
+            "bsonType": "objectId"
+          },
+          "country": {
+            "bsonType": "objectId"
+          },
+          "createdAt": {
+            "bsonType": "date"
+          },
+          "distributor": {
+            "bsonType": "string"
+          },
+          "email": {
+            "bsonType": "string"
+          },
+          "genreIds": {
+            "bsonType": "array",
+            "items": {
+              "bsonType": "objectId"
+            }
+          },
+          "language": {
+            "bsonType": "objectId"
+          },
+          "name": {
+            "bsonType": "string"
+          },
+          "productionHouse": {
+            "bsonType": "string"
+          },
+          "releaseDate": {
+            "bsonType": "date"
+          },
+          "role": {
+            "bsonType": "string"
+          },
+          "synopsis": {
+            "bsonType": "string"
+          },
+          "title": {
+            "bsonType": "string"
+          },
+          "trailerUrl": {
+            "bsonType": "string"
+          },
+          "updatedAt": {
+            "bsonType": "date"
+          }
+        }
+      }
+    },
+    "test.genres": {
+      "ns": "test.genres",
+      "jsonSchema": {
+        "bsonType": "object",
+        "required": [
+          "_id",
+          "name"
+        ],
+        "properties": {
+          "_id": {
+            "bsonType": "objectId"
+          },
+          "name": {
+            "bsonType": "string"
+          }
+        }
+      }
+    },
+    "test.languages": {
+      "ns": "test.languages",
+      "jsonSchema": {
+        "bsonType": "object",
+        "required": [
+          "_id",
+          "name"
+        ],
+        "properties": {
+          "_id": {
+            "bsonType": "objectId"
+          },
+          "__v": {
+            "bsonType": "int"
+          },
+          "description": {
+            "bsonType": "string"
+          },
+          "name": {
+            "bsonType": "string"
+          }
+        }
+      }
+    },
+    "test.nominations": {
+      "ns": "test.nominations",
+      "jsonSchema": {
+        "bsonType": "object",
+        "required": [
+          "_id",
+          "__v",
+          "awardCategoryId",
+          "crewMemberId",
+          "isWinner",
+          "submissionId",
+          "year"
+        ],
+        "properties": {
+          "_id": {
+            "bsonType": "objectId"
+          },
+          "__v": {
+            "bsonType": "int"
+          },
+          "awardCategoryId": {
+            "bsonType": "objectId"
+          },
+          "crewMemberId": {
+            "bsonType": "objectId"
+          },
+          "isWinner": {
+            "bsonType": "bool"
+          },
+          "submissionId": {
+            "bsonType": "objectId"
+          },
+          "year": {
+            "bsonType": "int"
+          }
+        }
+      }
+    },
+    "test.submissiongenres": {
+      "ns": "test.submissiongenres",
+      "jsonSchema": {
+        "bsonType": "object",
+        "required": [
+          "_id",
+          "__v",
+          "genreId",
+          "submissionId"
+        ],
+        "properties": {
+          "_id": {
+            "bsonType": "objectId"
+          },
+          "__v": {
+            "bsonType": "int"
+          },
+          "genreId": {
+            "bsonType": "objectId"
+          },
+          "submissionId": {
+            "bsonType": "objectId"
+          }
+        }
+      }
+    },
+    "test.submissions": {
+      "ns": "test.submissions",
+      "jsonSchema": {
+        "bsonType": "object",
+        "required": [
+          "_id",
+          "__v",
+          "contentTypeId",
+          "countryId",
+          "createdAt",
+          "creatorId",
+          "crew",
+          "distributor",
+          "genreIds",
+          "imdbUrl",
+          "isFeatured",
+          "landscapeImageUrl",
+          "languageId",
+          "potraitImageUrl",
+          "productionHouse",
+          "releaseDate",
+          "status",
+          "synopsis",
+          "title",
+          "trailerUrl",
+          "updatedAt"
+        ],
+        "properties": {
+          "_id": {
+            "bsonType": "objectId"
+          },
+          "__v": {
+            "bsonType": "int"
+          },
+          "contentTypeId": {
+            "bsonType": "objectId"
+          },
+          "countryId": {
+            "bsonType": "objectId"
+          },
+          "createdAt": {
+            "bsonType": "date"
+          },
+          "creatorId": {
+            "bsonType": "objectId"
+          },
+          "crew": {
+            "bsonType": "object",
+            "properties": {
+              "actors": {
+                "bsonType": "array",
+                "items": {
+                  "bsonType": "object",
+                  "properties": {
+                    "_id": {
+                      "bsonType": "objectId"
+                    },
+                    "biography": {
+                      "bsonType": "string"
+                    },
+                    "fullName": {
+                      "bsonType": "string"
+                    },
+                    "imageUrl": {
+                      "bsonType": "string"
+                    },
+                    "instagramUrl": {
+                      "bsonType": "string"
+                    },
+                    "role": {
+                      "bsonType": "string"
+                    }
+                  },
+                  "required": [
+                    "_id",
+                    "biography",
+                    "fullName",
+                    "imageUrl",
+                    "instagramUrl",
+                    "role"
+                  ]
+                }
+              },
+              "directors": {
+                "bsonType": "array",
+                "items": {
+                  "bsonType": "object",
+                  "properties": {
+                    "_id": {
+                      "bsonType": "objectId"
+                    },
+                    "biography": {
+                      "bsonType": "string"
+                    },
+                    "fullName": {
+                      "bsonType": "string"
+                    },
+                    "imageUrl": {
+                      "bsonType": "string"
+                    },
+                    "instagramUrl": {
+                      "bsonType": "string"
+                    },
+                    "role": {
+                      "bsonType": "string"
+                    }
+                  },
+                  "required": [
+                    "_id",
+                    "biography",
+                    "fullName",
+                    "imageUrl",
+                    "instagramUrl",
+                    "role"
+                  ]
+                }
+              },
+              "other": {
+                "bsonType": "array",
+                "items": {
+                  "bsonType": "object",
+                  "properties": {
+                    "_id": {
+                      "bsonType": "objectId"
+                    },
+                    "biography": {
+                      "bsonType": "string"
+                    },
+                    "fullName": {
+                      "bsonType": "string"
+                    },
+                    "imageUrl": {
+                      "bsonType": "string"
+                    },
+                    "instagramUrl": {
+                      "bsonType": "string"
+                    },
+                    "role": {
+                      "bsonType": "string"
+                    }
+                  },
+                  "required": [
+                    "_id",
+                    "biography",
+                    "fullName",
+                    "imageUrl",
+                    "instagramUrl",
+                    "role"
+                  ]
+                }
+              },
+              "producers": {
+                "bsonType": "array",
+                "items": {
+                  "bsonType": "object",
+                  "properties": {
+                    "_id": {
+                      "bsonType": "objectId"
+                    },
+                    "biography": {
+                      "bsonType": "string"
+                    },
+                    "fullName": {
+                      "bsonType": "string"
+                    },
+                    "imageUrl": {
+                      "bsonType": "string"
+                    },
+                    "instagramUrl": {
+                      "bsonType": "string"
+                    },
+                    "role": {
+                      "bsonType": "string"
+                    }
+                  },
+                  "required": [
+                    "_id",
+                    "biography",
+                    "fullName",
+                    "imageUrl",
+                    "instagramUrl",
+                    "role"
+                  ]
+                }
+              }
+            },
+            "required": [
+              "actors",
+              "directors",
+              "other",
+              "producers"
+            ]
+          },
+          "distributor": {
+            "bsonType": "string"
+          },
+          "genreIds": {
+            "bsonType": "array",
+            "items": {
+              "bsonType": "objectId"
+            }
+          },
+          "imdbUrl": {
+            "bsonType": "string"
+          },
+          "isFeatured": {
+            "bsonType": "bool"
+          },
+          "landscapeImageUrl": {
+            "bsonType": "string"
+          },
+          "languageId": {
+            "bsonType": "objectId"
+          },
+          "potraitImageUrl": {
+            "bsonType": "string"
+          },
+          "productionHouse": {
+            "bsonType": "string"
+          },
+          "releaseDate": {
+            "bsonType": "date"
+          },
+          "status": {
+            "bsonType": "string"
+          },
+          "synopsis": {
+            "bsonType": "string"
+          },
+          "title": {
+            "bsonType": "string"
+          },
+          "trailerUrl": {
+            "bsonType": "string"
+          },
+          "updatedAt": {
+            "bsonType": "date"
+          }
+        }
+      }
+    },
+    "test.users": {
+      "ns": "test.users",
+      "jsonSchema": {
+        "bsonType": "object",
+        "required": [
+          "_id",
+          "__v",
+          "createdAt",
+          "email",
+          "fullName",
+          "password",
+          "profilePicture",
+          "role",
+          "updatedAt"
+        ],
+        "properties": {
+          "_id": {
+            "bsonType": "objectId"
+          },
+          "__v": {
+            "bsonType": "int"
+          },
+          "bio": {
+            "bsonType": "string"
+          },
+          "createdAt": {
+            "bsonType": "date"
+          },
+          "email": {
+            "bsonType": "string"
+          },
+          "fullName": {
+            "bsonType": "string"
+          },
+          "password": {
+            "bsonType": "string"
+          },
+          "profilePicture": {
+            "bsonType": "string"
+          },
+          "role": {
+            "bsonType": "string"
+          },
+          "updatedAt": {
+            "bsonType": "date"
+          }
+        }
+      }
+    }
+  },
+  "relationships": [
+    {
+      "id": "8a61d63f-1a47-4026-86ad-b5884df29866",
+      "relationship": [
+        {
+          "ns": "test.nominations",
+          "fields": [
+            "awardCategoryId"
+          ],
+          "cardinality": 1
+        },
+        {
+          "ns": "test.awardcategories",
+          "fields": [
+            "_id"
+          ],
+          "cardinality": 1
+        }
+      ],
+      "isInferred": true
+    },
+    {
+      "id": "cf3f3579-b6fc-4dc3-9b16-5b33bff75118",
+      "relationship": [
+        {
+          "ns": "test.filmenquiries",
+          "fields": [
+            "contentType"
+          ],
+          "cardinality": 1
+        },
+        {
+          "ns": "test.contenttypes",
+          "fields": [
+            "_id"
+          ],
+          "cardinality": 1
+        }
+      ],
+      "isInferred": true
+    },
+    {
+      "id": "14eb1165-d74e-45e7-b12e-64cc95bad325",
+      "relationship": [
+        {
+          "ns": "test.submissions",
+          "fields": [
+            "contentTypeId"
+          ],
+          "cardinality": 1
+        },
+        {
+          "ns": "test.contenttypes",
+          "fields": [
+            "_id"
+          ],
+          "cardinality": 1
+        }
+      ],
+      "isInferred": true
+    },
+    {
+      "id": "8288a02a-4200-4ee6-9cff-5332dd6af374",
+      "relationship": [
+        {
+          "ns": "test.filmenquiries",
+          "fields": [
+            "country"
+          ],
+          "cardinality": 1
+        },
+        {
+          "ns": "test.countries",
+          "fields": [
+            "_id"
+          ],
+          "cardinality": 1
+        }
+      ],
+      "isInferred": true
+    },
+    {
+      "id": "810cd014-2b30-4496-a9f6-861cdf647159",
+      "relationship": [
+        {
+          "ns": "test.submissions",
+          "fields": [
+            "countryId"
+          ],
+          "cardinality": 1
+        },
+        {
+          "ns": "test.countries",
+          "fields": [
+            "_id"
+          ],
+          "cardinality": 1
+        }
+      ],
+      "isInferred": true
+    },
+    {
+      "id": "c54830e1-8102-4c24-a8e0-7149b8a9bb50",
+      "relationship": [
+        {
+          "ns": "test.crewassignments",
+          "fields": [
+            "crewMemberId"
+          ],
+          "cardinality": 1
+        },
+        {
+          "ns": "test.crewmembers",
+          "fields": [
+            "_id"
+          ],
+          "cardinality": 1
+        }
+      ],
+      "isInferred": true
+    },
+    {
+      "id": "a314a0ab-2cea-4934-a404-05e0815ee98b",
+      "relationship": [
+        {
+          "ns": "test.nominations",
+          "fields": [
+            "crewMemberId"
+          ],
+          "cardinality": 1
+        },
+        {
+          "ns": "test.crewmembers",
+          "fields": [
+            "_id"
+          ],
+          "cardinality": 1
+        }
+      ],
+      "isInferred": true
+    },
+    {
+      "id": "8c5a6fe2-634a-4451-a125-07b91f17c9d5",
+      "relationship": [
+        {
+          "ns": "test.crewassignments",
+          "fields": [
+            "crewRoleId"
+          ],
+          "cardinality": 1
+        },
+        {
+          "ns": "test.crewroles",
+          "fields": [
+            "_id"
+          ],
+          "cardinality": 1
+        }
+      ],
+      "isInferred": true
+    },
+    {
+      "id": "08ed50fe-11bf-4702-9da8-82270e02a347",
+      "relationship": [
+        {
+          "ns": "test.filmenquiries",
+          "fields": [
+            "genreIds"
+          ],
+          "cardinality": 1
+        },
+        {
+          "ns": "test.genres",
+          "fields": [
+            "_id"
+          ],
+          "cardinality": 1
+        }
+      ],
+      "isInferred": true
+    },
+    {
+      "id": "8cf29a23-976c-43bd-aa7d-d60c120acfd1",
+      "relationship": [
+        {
+          "ns": "test.submissiongenres",
+          "fields": [
+            "genreId"
+          ],
+          "cardinality": 1
+        },
+        {
+          "ns": "test.genres",
+          "fields": [
+            "_id"
+          ],
+          "cardinality": 1
+        }
+      ],
+      "isInferred": true
+    },
+    {
+      "id": "3cf6c294-572d-44db-9621-e0c8c8a2d1fb",
+      "relationship": [
+        {
+          "ns": "test.submissions",
+          "fields": [
+            "genreIds"
+          ],
+          "cardinality": 1
+        },
+        {
+          "ns": "test.genres",
+          "fields": [
+            "_id"
+          ],
+          "cardinality": 1
+        }
+      ],
+      "isInferred": true
+    },
+    {
+      "id": "a0b8e2f2-86b2-494b-b851-881cf8045aed",
+      "relationship": [
+        {
+          "ns": "test.filmenquiries",
+          "fields": [
+            "language"
+          ],
+          "cardinality": 1
+        },
+        {
+          "ns": "test.languages",
+          "fields": [
+            "_id"
+          ],
+          "cardinality": 1
+        }
+      ],
+      "isInferred": true
+    },
+    {
+      "id": "d2303089-3bf0-47a6-84b4-271c304dac9f",
+      "relationship": [
+        {
+          "ns": "test.submissions",
+          "fields": [
+            "languageId"
+          ],
+          "cardinality": 1
+        },
+        {
+          "ns": "test.languages",
+          "fields": [
+            "_id"
+          ],
+          "cardinality": 1
+        }
+      ],
+      "isInferred": true
+    },
+    {
+      "id": "0b4fb1ef-6cfb-4b4d-99af-81d467a1b423",
+      "relationship": [
+        {
+          "ns": "test.crewassignments",
+          "fields": [
+            "submissionId"
+          ],
+          "cardinality": 1
+        },
+        {
+          "ns": "test.submissions",
+          "fields": [
+            "_id"
+          ],
+          "cardinality": 1
+        }
+      ],
+      "isInferred": true
+    },
+    {
+      "id": "7715ec4a-0374-4526-9092-7442b50450a0",
+      "relationship": [
+        {
+          "ns": "test.nominations",
+          "fields": [
+            "submissionId"
+          ],
+          "cardinality": 1
+        },
+        {
+          "ns": "test.submissions",
+          "fields": [
+            "_id"
+          ],
+          "cardinality": 1
+        }
+      ],
+      "isInferred": true
+    },
+    {
+      "id": "75425d04-45cf-4456-8d3d-f87da472f20f",
+      "relationship": [
+        {
+          "ns": "test.submissiongenres",
+          "fields": [
+            "submissionId"
+          ],
+          "cardinality": 1
+        },
+        {
+          "ns": "test.submissions",
+          "fields": [
+            "_id"
+          ],
+          "cardinality": 1
+        }
+      ],
+      "isInferred": true
+    }
+  ]
+}

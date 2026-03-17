@@ -1,0 +1,2540 @@
+[
+  {
+    "_id": 2,
+    "submissionId": 2,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2023,
+    "__v": 0
+  },
+  {
+    "_id": 3,
+    "submissionId": 3,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 5,
+    "submissionId": 5,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 7,
+    "submissionId": 7,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 9,
+    "submissionId": 9,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 10,
+    "submissionId": 10,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 12,
+    "submissionId": 12,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 13,
+    "submissionId": 13,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 14,
+    "submissionId": 14,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 17,
+    "submissionId": 17,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 18,
+    "submissionId": 18,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 19,
+    "submissionId": 19,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 20,
+    "submissionId": 20,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2023,
+    "__v": 0
+  },
+  {
+    "_id": 21,
+    "submissionId": 21,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 23,
+    "submissionId": 23,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2023,
+    "__v": 0
+  },
+  {
+    "_id": 24,
+    "submissionId": 24,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2023,
+    "__v": 0
+  },
+  {
+    "_id": 25,
+    "submissionId": 25,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 26,
+    "submissionId": 26,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2023,
+    "__v": 0
+  },
+  {
+    "_id": 29,
+    "submissionId": 29,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 30,
+    "submissionId": 30,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 31,
+    "submissionId": 31,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 32,
+    "submissionId": 32,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 34,
+    "submissionId": 34,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 39,
+    "submissionId": 39,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2023,
+    "__v": 0
+  },
+  {
+    "_id": 40,
+    "submissionId": 40,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 41,
+    "submissionId": 41,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2023,
+    "__v": 0
+  },
+  {
+    "_id": 42,
+    "submissionId": 42,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 46,
+    "submissionId": 46,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2023,
+    "__v": 0
+  },
+  {
+    "_id": 48,
+    "submissionId": 48,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 49,
+    "submissionId": 49,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 50,
+    "submissionId": 50,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2023,
+    "__v": 0
+  },
+  {
+    "_id": 51,
+    "submissionId": 51,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 53,
+    "submissionId": 53,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2023,
+    "__v": 0
+  },
+  {
+    "_id": 54,
+    "submissionId": 54,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 56,
+    "submissionId": 56,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 57,
+    "submissionId": 57,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 58,
+    "submissionId": 58,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 60,
+    "submissionId": 60,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 65,
+    "submissionId": 65,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 67,
+    "submissionId": 67,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 68,
+    "submissionId": 68,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 70,
+    "submissionId": 70,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2023,
+    "__v": 0
+  },
+  {
+    "_id": 71,
+    "submissionId": 71,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 72,
+    "submissionId": 72,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 73,
+    "submissionId": 73,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 74,
+    "submissionId": 74,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 80,
+    "submissionId": 80,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 78,
+    "submissionId": 78,
+    "crewMemberId": null,
+    "awardCategoryId": 8.0,
+    "isWinner": false,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 79,
+    "submissionId": 79,
+    "crewMemberId": null,
+    "awardCategoryId": 8.0,
+    "isWinner": false,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 28,
+    "submissionId": 28,
+    "crewMemberId": null,
+    "awardCategoryId": 16.0,
+    "isWinner": false,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 36,
+    "submissionId": 36,
+    "crewMemberId": null,
+    "awardCategoryId": 17.0,
+    "isWinner": false,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 33,
+    "submissionId": 33,
+    "crewMemberId": 1177.0,
+    "awardCategoryId": 1.0,
+    "isWinner": true,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 8,
+    "submissionId": 8,
+    "crewMemberId": null,
+    "awardCategoryId": 8.0,
+    "isWinner": false,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 52,
+    "submissionId": 52,
+    "crewMemberId": null,
+    "awardCategoryId": 8.0,
+    "isWinner": false,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 75,
+    "submissionId": 75,
+    "crewMemberId": null,
+    "awardCategoryId": 16.0,
+    "isWinner": false,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 64,
+    "submissionId": 64,
+    "crewMemberId": null,
+    "awardCategoryId": 8.0,
+    "isWinner": false,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 55,
+    "submissionId": 55,
+    "crewMemberId": null,
+    "awardCategoryId": 8.0,
+    "isWinner": false,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 27,
+    "submissionId": 27,
+    "crewMemberId": null,
+    "awardCategoryId": 8.0,
+    "isWinner": false,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 4,
+    "submissionId": 4,
+    "crewMemberId": null,
+    "awardCategoryId": 8.0,
+    "isWinner": false,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 81,
+    "submissionId": 81,
+    "crewMemberId": null,
+    "awardCategoryId": 8.0,
+    "isWinner": false,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 45,
+    "submissionId": 45,
+    "crewMemberId": null,
+    "awardCategoryId": 8.0,
+    "isWinner": false,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 1,
+    "submissionId": 1,
+    "crewMemberId": null,
+    "awardCategoryId": 8.0,
+    "isWinner": false,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 43,
+    "submissionId": 43,
+    "crewMemberId": null,
+    "awardCategoryId": 8.0,
+    "isWinner": false,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 11,
+    "submissionId": 11,
+    "crewMemberId": null,
+    "awardCategoryId": 8.0,
+    "isWinner": false,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 66,
+    "submissionId": 66,
+    "crewMemberId": null,
+    "awardCategoryId": 8.0,
+    "isWinner": false,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 69,
+    "submissionId": 69,
+    "crewMemberId": null,
+    "awardCategoryId": 8.0,
+    "isWinner": false,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 22,
+    "submissionId": 22,
+    "crewMemberId": null,
+    "awardCategoryId": 8.0,
+    "isWinner": false,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 63,
+    "submissionId": 63,
+    "crewMemberId": null,
+    "awardCategoryId": 8.0,
+    "isWinner": false,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 15,
+    "submissionId": 15,
+    "crewMemberId": null,
+    "awardCategoryId": 8.0,
+    "isWinner": false,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 47,
+    "submissionId": 47,
+    "crewMemberId": null,
+    "awardCategoryId": 8.0,
+    "isWinner": false,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 76,
+    "submissionId": 76,
+    "crewMemberId": null,
+    "awardCategoryId": 8.0,
+    "isWinner": false,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 16,
+    "submissionId": 16,
+    "crewMemberId": null,
+    "awardCategoryId": 17.0,
+    "isWinner": false,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 44,
+    "submissionId": 44,
+    "crewMemberId": null,
+    "awardCategoryId": 8.0,
+    "isWinner": false,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 35,
+    "submissionId": 35,
+    "crewMemberId": null,
+    "awardCategoryId": 16.0,
+    "isWinner": false,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 37,
+    "submissionId": 37,
+    "crewMemberId": null,
+    "awardCategoryId": 16.0,
+    "isWinner": false,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 59,
+    "submissionId": 59,
+    "crewMemberId": null,
+    "awardCategoryId": 8.0,
+    "isWinner": false,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 82,
+    "submissionId": 82,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 84,
+    "submissionId": 84,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 85,
+    "submissionId": 85,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 87,
+    "submissionId": 87,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 88,
+    "submissionId": 88,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 89,
+    "submissionId": 89,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 94,
+    "submissionId": 94,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2023,
+    "__v": 0
+  },
+  {
+    "_id": 96,
+    "submissionId": 96,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 97,
+    "submissionId": 97,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 98,
+    "submissionId": 98,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 100,
+    "submissionId": 100,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 101,
+    "submissionId": 101,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 102,
+    "submissionId": 102,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 103,
+    "submissionId": 103,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 106,
+    "submissionId": 106,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 107,
+    "submissionId": 107,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 109,
+    "submissionId": 109,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 111,
+    "submissionId": 111,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 112,
+    "submissionId": 112,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 113,
+    "submissionId": 113,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 114,
+    "submissionId": 114,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 121,
+    "submissionId": 121,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 122,
+    "submissionId": 122,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 123,
+    "submissionId": 123,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 124,
+    "submissionId": 124,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 127,
+    "submissionId": 127,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 128,
+    "submissionId": 128,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 129,
+    "submissionId": 129,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 131,
+    "submissionId": 131,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 132,
+    "submissionId": 132,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 134,
+    "submissionId": 134,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2023,
+    "__v": 0
+  },
+  {
+    "_id": 135,
+    "submissionId": 135,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 137,
+    "submissionId": 137,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 138,
+    "submissionId": 138,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2022,
+    "__v": 0
+  },
+  {
+    "_id": 139,
+    "submissionId": 139,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 143,
+    "submissionId": 143,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 146,
+    "submissionId": 146,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2023,
+    "__v": 0
+  },
+  {
+    "_id": 148,
+    "submissionId": 148,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2023,
+    "__v": 0
+  },
+  {
+    "_id": 150,
+    "submissionId": 150,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 153,
+    "submissionId": 153,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 157,
+    "submissionId": 157,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 158,
+    "submissionId": 158,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 161,
+    "submissionId": 161,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 104,
+    "submissionId": 104,
+    "crewMemberId": null,
+    "awardCategoryId": 5.0,
+    "isWinner": false,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 162,
+    "submissionId": 162,
+    "crewMemberId": null,
+    "awardCategoryId": 8.0,
+    "isWinner": false,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 140,
+    "submissionId": 140,
+    "crewMemberId": null,
+    "awardCategoryId": 8.0,
+    "isWinner": false,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 151,
+    "submissionId": 151,
+    "crewMemberId": null,
+    "awardCategoryId": 8.0,
+    "isWinner": false,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 118,
+    "submissionId": 118,
+    "crewMemberId": null,
+    "awardCategoryId": 8.0,
+    "isWinner": false,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 116,
+    "submissionId": 116,
+    "crewMemberId": null,
+    "awardCategoryId": 8.0,
+    "isWinner": false,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 141,
+    "submissionId": 141,
+    "crewMemberId": null,
+    "awardCategoryId": 5.0,
+    "isWinner": false,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 120,
+    "submissionId": 120,
+    "crewMemberId": 632.0,
+    "awardCategoryId": 43.0,
+    "isWinner": true,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 136,
+    "submissionId": 136,
+    "crewMemberId": null,
+    "awardCategoryId": 16.0,
+    "isWinner": false,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 149,
+    "submissionId": 149,
+    "crewMemberId": null,
+    "awardCategoryId": 17.0,
+    "isWinner": false,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 105,
+    "submissionId": 105,
+    "crewMemberId": null,
+    "awardCategoryId": 8.0,
+    "isWinner": false,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 115,
+    "submissionId": 115,
+    "crewMemberId": null,
+    "awardCategoryId": 17.0,
+    "isWinner": false,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 126,
+    "submissionId": 126,
+    "crewMemberId": null,
+    "awardCategoryId": 16.0,
+    "isWinner": false,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 155,
+    "submissionId": 155,
+    "crewMemberId": null,
+    "awardCategoryId": 8.0,
+    "isWinner": false,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 144,
+    "submissionId": 144,
+    "crewMemberId": null,
+    "awardCategoryId": 8.0,
+    "isWinner": false,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 119,
+    "submissionId": 119,
+    "crewMemberId": null,
+    "awardCategoryId": 8.0,
+    "isWinner": false,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 93,
+    "submissionId": 93,
+    "crewMemberId": 503.0,
+    "awardCategoryId": 34.0,
+    "isWinner": true,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 99,
+    "submissionId": 99,
+    "crewMemberId": null,
+    "awardCategoryId": 8.0,
+    "isWinner": false,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 110,
+    "submissionId": 110,
+    "crewMemberId": null,
+    "awardCategoryId": 8.0,
+    "isWinner": false,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 83,
+    "submissionId": 83,
+    "crewMemberId": null,
+    "awardCategoryId": 8.0,
+    "isWinner": false,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 117,
+    "submissionId": 117,
+    "crewMemberId": null,
+    "awardCategoryId": 8.0,
+    "isWinner": false,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 86,
+    "submissionId": 86,
+    "crewMemberId": null,
+    "awardCategoryId": 8.0,
+    "isWinner": false,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 125,
+    "submissionId": 125,
+    "crewMemberId": null,
+    "awardCategoryId": 8.0,
+    "isWinner": false,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 159,
+    "submissionId": 159,
+    "crewMemberId": null,
+    "awardCategoryId": 8.0,
+    "isWinner": false,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 156,
+    "submissionId": 156,
+    "crewMemberId": null,
+    "awardCategoryId": 8.0,
+    "isWinner": false,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 147,
+    "submissionId": 147,
+    "crewMemberId": null,
+    "awardCategoryId": 8.0,
+    "isWinner": false,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 92,
+    "submissionId": 92,
+    "crewMemberId": null,
+    "awardCategoryId": 8.0,
+    "isWinner": false,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 108,
+    "submissionId": 108,
+    "crewMemberId": null,
+    "awardCategoryId": 8.0,
+    "isWinner": false,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 160,
+    "submissionId": 160,
+    "crewMemberId": null,
+    "awardCategoryId": 8.0,
+    "isWinner": false,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 152,
+    "submissionId": 152,
+    "crewMemberId": 1176.0,
+    "awardCategoryId": 32.0,
+    "isWinner": true,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 142,
+    "submissionId": 142,
+    "crewMemberId": 733.0,
+    "awardCategoryId": 44.0,
+    "isWinner": true,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 133,
+    "submissionId": 133,
+    "crewMemberId": null,
+    "awardCategoryId": 8.0,
+    "isWinner": false,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 90,
+    "submissionId": 90,
+    "crewMemberId": null,
+    "awardCategoryId": 8.0,
+    "isWinner": false,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 163,
+    "submissionId": 163,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 164,
+    "submissionId": 164,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 165,
+    "submissionId": 165,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 166,
+    "submissionId": 166,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 167,
+    "submissionId": 167,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 168,
+    "submissionId": 168,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 169,
+    "submissionId": 169,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 171,
+    "submissionId": 171,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 172,
+    "submissionId": 172,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 173,
+    "submissionId": 173,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 174,
+    "submissionId": 174,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 175,
+    "submissionId": 175,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 177,
+    "submissionId": 177,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 178,
+    "submissionId": 178,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 179,
+    "submissionId": 179,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 180,
+    "submissionId": 180,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 181,
+    "submissionId": 181,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 182,
+    "submissionId": 182,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 183,
+    "submissionId": 183,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 184,
+    "submissionId": 184,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 185,
+    "submissionId": 185,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 186,
+    "submissionId": 186,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 187,
+    "submissionId": 187,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 188,
+    "submissionId": 188,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 189,
+    "submissionId": 189,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2023,
+    "__v": 0
+  },
+  {
+    "_id": 191,
+    "submissionId": 191,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 194,
+    "submissionId": 194,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 196,
+    "submissionId": 196,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2023,
+    "__v": 0
+  },
+  {
+    "_id": 198,
+    "submissionId": 198,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 201,
+    "submissionId": 201,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2023,
+    "__v": 0
+  },
+  {
+    "_id": 202,
+    "submissionId": 202,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 206,
+    "submissionId": 206,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 209,
+    "submissionId": 209,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 211,
+    "submissionId": 211,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 212,
+    "submissionId": 212,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 213,
+    "submissionId": 213,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 214,
+    "submissionId": 214,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 215,
+    "submissionId": 215,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 216,
+    "submissionId": 216,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 218,
+    "submissionId": 218,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 219,
+    "submissionId": 219,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 224,
+    "submissionId": 224,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 225,
+    "submissionId": 225,
+    "crewMemberId": null,
+    "awardCategoryId": null,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 227,
+    "submissionId": 23,
+    "crewMemberId": null,
+    "awardCategoryId": 1.0,
+    "isWinner": true,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 130,
+    "submissionId": 130,
+    "crewMemberId": null,
+    "awardCategoryId": 2.0,
+    "isWinner": true,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 145,
+    "submissionId": 145,
+    "crewMemberId": null,
+    "awardCategoryId": 3.0,
+    "isWinner": true,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 61,
+    "submissionId": 61,
+    "crewMemberId": null,
+    "awardCategoryId": 4.0,
+    "isWinner": true,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 228,
+    "submissionId": 46,
+    "crewMemberId": null,
+    "awardCategoryId": 5.0,
+    "isWinner": true,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 38,
+    "submissionId": 38,
+    "crewMemberId": null,
+    "awardCategoryId": 6.0,
+    "isWinner": true,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 91,
+    "submissionId": 91,
+    "crewMemberId": null,
+    "awardCategoryId": 7.0,
+    "isWinner": true,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 229,
+    "submissionId": 70,
+    "crewMemberId": null,
+    "awardCategoryId": 8.0,
+    "isWinner": true,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 207,
+    "submissionId": 207,
+    "crewMemberId": null,
+    "awardCategoryId": 9.0,
+    "isWinner": true,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 154,
+    "submissionId": 154,
+    "crewMemberId": null,
+    "awardCategoryId": 10.0,
+    "isWinner": true,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 203,
+    "submissionId": 203,
+    "crewMemberId": null,
+    "awardCategoryId": 11.0,
+    "isWinner": true,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 230,
+    "submissionId": 24,
+    "crewMemberId": null,
+    "awardCategoryId": 13.0,
+    "isWinner": true,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 95,
+    "submissionId": 95,
+    "crewMemberId": null,
+    "awardCategoryId": 14.0,
+    "isWinner": true,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 6,
+    "submissionId": 6,
+    "crewMemberId": null,
+    "awardCategoryId": 15.0,
+    "isWinner": true,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 232,
+    "submissionId": 228,
+    "crewMemberId": null,
+    "awardCategoryId": 8.0,
+    "isWinner": false,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 221,
+    "submissionId": 221,
+    "crewMemberId": null,
+    "awardCategoryId": 8.0,
+    "isWinner": false,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 204,
+    "submissionId": 204,
+    "crewMemberId": null,
+    "awardCategoryId": 16.0,
+    "isWinner": false,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 205,
+    "submissionId": 205,
+    "crewMemberId": null,
+    "awardCategoryId": 5.0,
+    "isWinner": false,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 208,
+    "submissionId": 208,
+    "crewMemberId": null,
+    "awardCategoryId": 8.0,
+    "isWinner": false,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 220,
+    "submissionId": 220,
+    "crewMemberId": null,
+    "awardCategoryId": 8.0,
+    "isWinner": false,
+    "year": 2024,
+    "__v": 0
+  },
+  {
+    "_id": 210,
+    "submissionId": 210,
+    "crewMemberId": null,
+    "awardCategoryId": 8.0,
+    "isWinner": false,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 199,
+    "submissionId": 199,
+    "crewMemberId": null,
+    "awardCategoryId": 8.0,
+    "isWinner": false,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 176,
+    "submissionId": 176,
+    "crewMemberId": null,
+    "awardCategoryId": 8.0,
+    "isWinner": false,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 226,
+    "submissionId": 226,
+    "crewMemberId": null,
+    "awardCategoryId": 16.0,
+    "isWinner": false,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 222,
+    "submissionId": 222,
+    "crewMemberId": null,
+    "awardCategoryId": 16.0,
+    "isWinner": false,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 192,
+    "submissionId": 192,
+    "crewMemberId": null,
+    "awardCategoryId": 8.0,
+    "isWinner": false,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 190,
+    "submissionId": 190,
+    "crewMemberId": null,
+    "awardCategoryId": 8.0,
+    "isWinner": false,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 77,
+    "submissionId": 77,
+    "crewMemberId": null,
+    "awardCategoryId": 8.0,
+    "isWinner": false,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 195,
+    "submissionId": 195,
+    "crewMemberId": null,
+    "awardCategoryId": 8.0,
+    "isWinner": false,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 193,
+    "submissionId": 193,
+    "crewMemberId": null,
+    "awardCategoryId": 8.0,
+    "isWinner": false,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 170,
+    "submissionId": 170,
+    "crewMemberId": null,
+    "awardCategoryId": 8.0,
+    "isWinner": false,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 200,
+    "submissionId": 200,
+    "crewMemberId": null,
+    "awardCategoryId": 4.0,
+    "isWinner": false,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 223,
+    "submissionId": 223,
+    "crewMemberId": null,
+    "awardCategoryId": 8.0,
+    "isWinner": false,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 234,
+    "submissionId": 227,
+    "crewMemberId": null,
+    "awardCategoryId": 18.0,
+    "isWinner": false,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 235,
+    "submissionId": 229,
+    "crewMemberId": null,
+    "awardCategoryId": 8.0,
+    "isWinner": false,
+    "year": null,
+    "__v": 0
+  },
+  {
+    "_id": 237,
+    "submissionId": 231,
+    "crewMemberId": null,
+    "awardCategoryId": 8.0,
+    "isWinner": false,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 238,
+    "submissionId": 232,
+    "crewMemberId": null,
+    "awardCategoryId": 8.0,
+    "isWinner": false,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 240,
+    "submissionId": 233,
+    "crewMemberId": null,
+    "awardCategoryId": 8.0,
+    "isWinner": false,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 244,
+    "submissionId": 236,
+    "crewMemberId": null,
+    "awardCategoryId": 8.0,
+    "isWinner": false,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 248,
+    "submissionId": 242,
+    "crewMemberId": null,
+    "awardCategoryId": 4.0,
+    "isWinner": false,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 197,
+    "submissionId": 197,
+    "crewMemberId": null,
+    "awardCategoryId": 8.0,
+    "isWinner": false,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 62,
+    "submissionId": 62,
+    "crewMemberId": null,
+    "awardCategoryId": 8.0,
+    "isWinner": false,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 246,
+    "submissionId": 238,
+    "crewMemberId": null,
+    "awardCategoryId": 18.0,
+    "isWinner": false,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 245,
+    "submissionId": 240,
+    "crewMemberId": null,
+    "awardCategoryId": 5.0,
+    "isWinner": false,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 254,
+    "submissionId": 245,
+    "crewMemberId": null,
+    "awardCategoryId": 8.0,
+    "isWinner": false,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 255,
+    "submissionId": 246,
+    "crewMemberId": null,
+    "awardCategoryId": 8.0,
+    "isWinner": false,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 257,
+    "submissionId": 248,
+    "crewMemberId": null,
+    "awardCategoryId": 8.0,
+    "isWinner": false,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 258,
+    "submissionId": 249,
+    "crewMemberId": null,
+    "awardCategoryId": 8.0,
+    "isWinner": false,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 260,
+    "submissionId": 251,
+    "crewMemberId": null,
+    "awardCategoryId": 8.0,
+    "isWinner": false,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 261,
+    "submissionId": 252,
+    "crewMemberId": null,
+    "awardCategoryId": 8.0,
+    "isWinner": false,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 262,
+    "submissionId": 253,
+    "crewMemberId": null,
+    "awardCategoryId": 8.0,
+    "isWinner": false,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 263,
+    "submissionId": 254,
+    "crewMemberId": null,
+    "awardCategoryId": 8.0,
+    "isWinner": false,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 264,
+    "submissionId": 255,
+    "crewMemberId": null,
+    "awardCategoryId": 8.0,
+    "isWinner": false,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 266,
+    "submissionId": 259,
+    "crewMemberId": null,
+    "awardCategoryId": 8.0,
+    "isWinner": false,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 267,
+    "submissionId": 260,
+    "crewMemberId": null,
+    "awardCategoryId": 8.0,
+    "isWinner": false,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 274,
+    "submissionId": 264,
+    "crewMemberId": null,
+    "awardCategoryId": 8.0,
+    "isWinner": false,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 276,
+    "submissionId": 217,
+    "crewMemberId": null,
+    "awardCategoryId": 8.0,
+    "isWinner": false,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 279,
+    "submissionId": 176,
+    "crewMemberId": null,
+    "awardCategoryId": 8.0,
+    "isWinner": false,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 259,
+    "submissionId": 250,
+    "crewMemberId": null,
+    "awardCategoryId": 8.0,
+    "isWinner": false,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 282,
+    "submissionId": 247,
+    "crewMemberId": null,
+    "awardCategoryId": 8.0,
+    "isWinner": false,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 284,
+    "submissionId": 82,
+    "crewMemberId": null,
+    "awardCategoryId": 8.0,
+    "isWinner": false,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 286,
+    "submissionId": 265,
+    "crewMemberId": null,
+    "awardCategoryId": 8.0,
+    "isWinner": false,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 269,
+    "submissionId": 263,
+    "crewMemberId": null,
+    "awardCategoryId": 8.0,
+    "isWinner": false,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 287,
+    "submissionId": 266,
+    "crewMemberId": null,
+    "awardCategoryId": 8.0,
+    "isWinner": false,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 300,
+    "submissionId": 272,
+    "crewMemberId": null,
+    "awardCategoryId": 23.0,
+    "isWinner": false,
+    "year": 2023,
+    "__v": 0
+  },
+  {
+    "_id": 302,
+    "submissionId": 271,
+    "crewMemberId": null,
+    "awardCategoryId": 23.0,
+    "isWinner": false,
+    "year": 2023,
+    "__v": 0
+  },
+  {
+    "_id": 303,
+    "submissionId": 273,
+    "crewMemberId": null,
+    "awardCategoryId": 23.0,
+    "isWinner": false,
+    "year": 2023,
+    "__v": 0
+  },
+  {
+    "_id": 304,
+    "submissionId": 274,
+    "crewMemberId": null,
+    "awardCategoryId": 23.0,
+    "isWinner": false,
+    "year": 2023,
+    "__v": 0
+  },
+  {
+    "_id": 243,
+    "submissionId": 234,
+    "crewMemberId": 1163.0,
+    "awardCategoryId": 18.0,
+    "isWinner": true,
+    "year": null,
+    "__v": 0
+  },
+  {
+    "_id": 305,
+    "submissionId": 275,
+    "crewMemberId": null,
+    "awardCategoryId": 23.0,
+    "isWinner": false,
+    "year": 2023,
+    "__v": 0
+  },
+  {
+    "_id": 236,
+    "submissionId": 230,
+    "crewMemberId": 1179.0,
+    "awardCategoryId": 28.0,
+    "isWinner": true,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 289,
+    "submissionId": 262,
+    "crewMemberId": 1174.0,
+    "awardCategoryId": 33.0,
+    "isWinner": true,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 290,
+    "submissionId": 93,
+    "crewMemberId": 502.0,
+    "awardCategoryId": 42.0,
+    "isWinner": true,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 288,
+    "submissionId": 244,
+    "crewMemberId": 1175.0,
+    "awardCategoryId": 35.0,
+    "isWinner": true,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 247,
+    "submissionId": 241,
+    "crewMemberId": null,
+    "awardCategoryId": 36.0,
+    "isWinner": true,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 249,
+    "submissionId": 243,
+    "crewMemberId": null,
+    "awardCategoryId": 39.0,
+    "isWinner": true,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 268,
+    "submissionId": 262,
+    "crewMemberId": 1178.0,
+    "awardCategoryId": 40.0,
+    "isWinner": true,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 283,
+    "submissionId": 257,
+    "crewMemberId": 1160.0,
+    "awardCategoryId": 2.0,
+    "isWinner": true,
+    "year": 2025,
+    "__v": 0
+  },
+  {
+    "_id": 306,
+    "submissionId": 277,
+    "crewMemberId": null,
+    "awardCategoryId": 23.0,
+    "isWinner": false,
+    "year": 2023,
+    "__v": 0
+  },
+  {
+    "_id": 307,
+    "submissionId": 276,
+    "crewMemberId": null,
+    "awardCategoryId": 23.0,
+    "isWinner": false,
+    "year": 2023,
+    "__v": 0
+  },
+  {
+    "_id": 308,
+    "submissionId": 279,
+    "crewMemberId": null,
+    "awardCategoryId": 23.0,
+    "isWinner": false,
+    "year": 2023,
+    "__v": 0
+  },
+  {
+    "_id": 309,
+    "submissionId": 278,
+    "crewMemberId": null,
+    "awardCategoryId": 23.0,
+    "isWinner": false,
+    "year": 2023,
+    "__v": 0
+  },
+  {
+    "_id": 310,
+    "submissionId": 282,
+    "crewMemberId": null,
+    "awardCategoryId": 23.0,
+    "isWinner": false,
+    "year": 2023,
+    "__v": 0
+  },
+  {
+    "_id": 311,
+    "submissionId": 281,
+    "crewMemberId": null,
+    "awardCategoryId": 23.0,
+    "isWinner": false,
+    "year": 2023,
+    "__v": 0
+  },
+  {
+    "_id": 312,
+    "submissionId": 280,
+    "crewMemberId": null,
+    "awardCategoryId": 23.0,
+    "isWinner": false,
+    "year": 2023,
+    "__v": 0
+  },
+  {
+    "_id": 313,
+    "submissionId": 284,
+    "crewMemberId": null,
+    "awardCategoryId": 23.0,
+    "isWinner": false,
+    "year": 2023,
+    "__v": 0
+  },
+  {
+    "_id": 314,
+    "submissionId": 283,
+    "crewMemberId": null,
+    "awardCategoryId": 23.0,
+    "isWinner": false,
+    "year": 2023,
+    "__v": 0
+  }
+]

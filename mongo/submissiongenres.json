@@ -1,0 +1,1526 @@
+[
+  {
+    "_id": null,
+    "genreId": 6,
+    "submissionId": 152,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 11,
+    "submissionId": 152,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 5,
+    "submissionId": 33,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 6,
+    "submissionId": 33,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 10,
+    "submissionId": 33,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 5,
+    "submissionId": 3,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 5,
+    "submissionId": 4,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 6,
+    "submissionId": 4,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 7,
+    "submissionId": 4,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 8,
+    "submissionId": 8,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 9,
+    "submissionId": 8,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 10,
+    "submissionId": 11,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 5,
+    "submissionId": 15,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 10,
+    "submissionId": 15,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 11,
+    "submissionId": 15,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 12,
+    "submissionId": 16,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 5,
+    "submissionId": 19,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 13,
+    "submissionId": 19,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 11,
+    "submissionId": 33,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 5,
+    "submissionId": 26,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 6,
+    "submissionId": 27,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 15,
+    "submissionId": 27,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 16,
+    "submissionId": 27,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 1,
+    "submissionId": 27,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 5,
+    "submissionId": 28,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 17,
+    "submissionId": 28,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 5,
+    "submissionId": 29,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 1,
+    "submissionId": 33,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 5,
+    "submissionId": 36,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 10,
+    "submissionId": 36,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 19,
+    "submissionId": 37,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 21,
+    "submissionId": 40,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 22,
+    "submissionId": 40,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 23,
+    "submissionId": 40,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 24,
+    "submissionId": 40,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 25,
+    "submissionId": 40,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 26,
+    "submissionId": 40,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 27,
+    "submissionId": 40,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 20,
+    "submissionId": 40,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 5,
+    "submissionId": 43,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 5,
+    "submissionId": 44,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 10,
+    "submissionId": 45,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 5,
+    "submissionId": 52,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 5,
+    "submissionId": 55,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 7,
+    "submissionId": 55,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 5,
+    "submissionId": 59,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 6,
+    "submissionId": 59,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 28,
+    "submissionId": 59,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 5,
+    "submissionId": 62,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 5,
+    "submissionId": 63,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 29,
+    "submissionId": 63,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 30,
+    "submissionId": 63,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 17,
+    "submissionId": 63,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 19,
+    "submissionId": 63,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 6,
+    "submissionId": 64,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 29,
+    "submissionId": 64,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 31,
+    "submissionId": 64,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 4,
+    "submissionId": 64,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 29,
+    "submissionId": 66,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 32,
+    "submissionId": 66,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 32,
+    "submissionId": 69,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 5,
+    "submissionId": 75,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 11,
+    "submissionId": 75,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 33,
+    "submissionId": 75,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 18,
+    "submissionId": 75,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 5,
+    "submissionId": 76,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 19,
+    "submissionId": 76,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 32,
+    "submissionId": 78,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 5,
+    "submissionId": 79,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 5,
+    "submissionId": 81,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 34,
+    "submissionId": 82,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 19,
+    "submissionId": 82,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 35,
+    "submissionId": 82,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 29,
+    "submissionId": 83,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 19,
+    "submissionId": 83,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 36,
+    "submissionId": 83,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 37,
+    "submissionId": 86,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 5,
+    "submissionId": 86,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 29,
+    "submissionId": 86,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 19,
+    "submissionId": 86,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 5,
+    "submissionId": 90,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 5,
+    "submissionId": 92,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 5,
+    "submissionId": 99,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 41,
+    "submissionId": 99,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 32,
+    "submissionId": 100,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 6,
+    "submissionId": 104,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 42,
+    "submissionId": 104,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 43,
+    "submissionId": 104,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 29,
+    "submissionId": 104,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 36,
+    "submissionId": 104,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 10,
+    "submissionId": 108,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 44,
+    "submissionId": 108,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 45,
+    "submissionId": 108,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 13,
+    "submissionId": 110,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 19,
+    "submissionId": 110,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 5,
+    "submissionId": 115,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 6,
+    "submissionId": 115,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 10,
+    "submissionId": 115,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 11,
+    "submissionId": 115,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 1,
+    "submissionId": 115,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 18,
+    "submissionId": 115,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 41,
+    "submissionId": 116,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 46,
+    "submissionId": 116,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 47,
+    "submissionId": 116,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 19,
+    "submissionId": 116,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 35,
+    "submissionId": 116,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 5,
+    "submissionId": 117,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 29,
+    "submissionId": 117,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 32,
+    "submissionId": 117,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 19,
+    "submissionId": 117,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 5,
+    "submissionId": 118,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 41,
+    "submissionId": 119,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 10,
+    "submissionId": 119,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 5,
+    "submissionId": 125,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 10,
+    "submissionId": 125,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 5,
+    "submissionId": 126,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 6,
+    "submissionId": 126,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 8,
+    "submissionId": 126,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 10,
+    "submissionId": 126,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 11,
+    "submissionId": 126,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 5,
+    "submissionId": 133,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 11,
+    "submissionId": 133,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 1,
+    "submissionId": 133,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 2,
+    "submissionId": 133,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 5,
+    "submissionId": 135,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 13,
+    "submissionId": 135,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 18,
+    "submissionId": 135,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 5,
+    "submissionId": 140,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 29,
+    "submissionId": 141,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 49,
+    "submissionId": 141,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 36,
+    "submissionId": 141,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 50,
+    "submissionId": 144,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 5,
+    "submissionId": 147,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 6,
+    "submissionId": 147,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 10,
+    "submissionId": 147,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 10,
+    "submissionId": 149,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 18,
+    "submissionId": 149,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 51,
+    "submissionId": 149,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 5,
+    "submissionId": 151,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 3,
+    "submissionId": 151,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 4,
+    "submissionId": 151,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 19,
+    "submissionId": 155,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 5,
+    "submissionId": 156,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 30,
+    "submissionId": 156,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 31,
+    "submissionId": 156,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 1,
+    "submissionId": 156,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 19,
+    "submissionId": 156,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 52,
+    "submissionId": 156,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 5,
+    "submissionId": 159,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 53,
+    "submissionId": 159,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 6,
+    "submissionId": 159,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 8,
+    "submissionId": 159,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 10,
+    "submissionId": 159,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 5,
+    "submissionId": 162,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 1,
+    "submissionId": 162,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 18,
+    "submissionId": 162,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 19,
+    "submissionId": 162,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 7,
+    "submissionId": 170,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 32,
+    "submissionId": 170,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 54,
+    "submissionId": 171,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 29,
+    "submissionId": 175,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 47,
+    "submissionId": 175,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 5,
+    "submissionId": 176,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 6,
+    "submissionId": 176,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 55,
+    "submissionId": 176,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 5,
+    "submissionId": 185,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 13,
+    "submissionId": 185,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 5,
+    "submissionId": 93,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 5,
+    "submissionId": 189,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 5,
+    "submissionId": 190,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 41,
+    "submissionId": 190,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 57,
+    "submissionId": 192,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 58,
+    "submissionId": 192,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 13,
+    "submissionId": 192,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 30,
+    "submissionId": 192,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 17,
+    "submissionId": 192,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 18,
+    "submissionId": 192,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 32,
+    "submissionId": 193,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 5,
+    "submissionId": 195,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 30,
+    "submissionId": 195,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 52,
+    "submissionId": 195,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 12,
+    "submissionId": 197,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 32,
+    "submissionId": 199,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 32,
+    "submissionId": 200,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 5,
+    "submissionId": 204,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 6,
+    "submissionId": 204,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 10,
+    "submissionId": 204,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 11,
+    "submissionId": 204,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 1,
+    "submissionId": 204,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 18,
+    "submissionId": 204,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 5,
+    "submissionId": 205,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 59,
+    "submissionId": 205,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 5,
+    "submissionId": 206,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 60,
+    "submissionId": 206,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 13,
+    "submissionId": 208,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 61,
+    "submissionId": 208,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 1,
+    "submissionId": 208,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 18,
+    "submissionId": 208,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 5,
+    "submissionId": 210,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 54,
+    "submissionId": 210,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 62,
+    "submissionId": 210,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 5,
+    "submissionId": 216,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 49,
+    "submissionId": 216,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 6,
+    "submissionId": 217,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 5,
+    "submissionId": 221,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 41,
+    "submissionId": 221,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 19,
+    "submissionId": 221,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 5,
+    "submissionId": 222,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 41,
+    "submissionId": 222,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 5,
+    "submissionId": 223,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 39,
+    "submissionId": 223,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 63,
+    "submissionId": 223,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 64,
+    "submissionId": 223,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 65,
+    "submissionId": 223,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 66,
+    "submissionId": 223,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 67,
+    "submissionId": 223,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 68,
+    "submissionId": 223,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 6,
+    "submissionId": 226,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 19,
+    "submissionId": 226,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 5,
+    "submissionId": 1,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 1,
+    "submissionId": 1,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 2,
+    "submissionId": 1,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 3,
+    "submissionId": 1,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 4,
+    "submissionId": 1,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 14,
+    "submissionId": 22,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 5,
+    "submissionId": 35,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 6,
+    "submissionId": 35,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 10,
+    "submissionId": 35,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 11,
+    "submissionId": 35,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 1,
+    "submissionId": 35,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 18,
+    "submissionId": 35,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 38,
+    "submissionId": 93,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 39,
+    "submissionId": 93,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 12,
+    "submissionId": 238,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 40,
+    "submissionId": 93,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 19,
+    "submissionId": 93,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 29,
+    "submissionId": 240,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 32,
+    "submissionId": 242,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 56,
+    "submissionId": 188,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 3,
+    "submissionId": 264,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 6,
+    "submissionId": 265,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 5,
+    "submissionId": 136,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 8,
+    "submissionId": 136,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 48,
+    "submissionId": 136,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 32,
+    "submissionId": 243,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 29,
+    "submissionId": 241,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 5,
+    "submissionId": 262,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 6,
+    "submissionId": 262,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 5,
+    "submissionId": 244,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 10,
+    "submissionId": 244,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 18,
+    "submissionId": 244,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 5,
+    "submissionId": 120,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 14,
+    "submissionId": 120,
+    "__v": 0
+  },
+  {
+    "_id": null,
+    "genreId": 49,
+    "submissionId": 234,
+    "__v": 0
+  }
+]

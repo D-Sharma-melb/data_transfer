@@ -1,0 +1,192 @@
+[
+  {
+    "_id": 1,
+    "description": NaN,
+    "name": "Best Direction"
+  },
+  {
+    "_id": 2,
+    "description": NaN,
+    "name": "Best International Short Film"
+  },
+  {
+    "_id": 3,
+    "description": NaN,
+    "name": "Best Short Film Screenplay"
+  },
+  {
+    "_id": 4,
+    "description": NaN,
+    "name": "Best Documentary"
+  },
+  {
+    "_id": 5,
+    "description": NaN,
+    "name": "Best Animation"
+  },
+  {
+    "_id": 6,
+    "description": NaN,
+    "name": "Best Emerging Child Actor"
+  },
+  {
+    "_id": 7,
+    "description": NaN,
+    "name": "Best Student Movie"
+  },
+  {
+    "_id": 8,
+    "description": NaN,
+    "name": "Best Actor for Feature Films"
+  },
+  {
+    "_id": 9,
+    "description": NaN,
+    "name": "Best Actress for Feature Films"
+  },
+  {
+    "_id": 10,
+    "description": NaN,
+    "name": "Best Director for Feature Films"
+  },
+  {
+    "_id": 11,
+    "description": NaN,
+    "name": "Best Supporting Actor for Feature Films"
+  },
+  {
+    "_id": 12,
+    "description": NaN,
+    "name": "Best Supporting Actress for Feature Films"
+  },
+  {
+    "_id": 13,
+    "description": NaN,
+    "name": "Best Screenplay for Feature Films"
+  },
+  {
+    "_id": 14,
+    "description": NaN,
+    "name": "Best Cinematography for Feature Films"
+  },
+  {
+    "_id": 15,
+    "description": NaN,
+    "name": "Best Short Film Actress"
+  },
+  {
+    "_id": 16,
+    "description": "",
+    "name": "Best Feature Film"
+  },
+  {
+    "_id": 17,
+    "description": "",
+    "name": "Best OTT"
+  },
+  {
+    "_id": 18,
+    "description": "",
+    "name": "Best TV Series"
+  },
+  {
+    "_id": 20,
+    "description": "",
+    "name": "Best Short Film"
+  },
+  {
+    "_id": 21,
+    "description": "",
+    "name": "Best Short Film(Under 18)"
+  },
+  {
+    "_id": 23,
+    "description": "",
+    "name": "Best Actor"
+  },
+  {
+    "_id": 24,
+    "description": "",
+    "name": "Best Director"
+  },
+  {
+    "_id": 25,
+    "description": "",
+    "name": "Best Supporting Actor"
+  },
+  {
+    "_id": 26,
+    "description": "",
+    "name": "Best Screenplay Writer"
+  },
+  {
+    "_id": 27,
+    "description": "",
+    "name": "Best Actress"
+  },
+  {
+    "_id": 28,
+    "description": "",
+    "name": "Best Cinematography"
+  },
+  {
+    "_id": 29,
+    "description": "",
+    "name": "Best Supporting Actress"
+  },
+  {
+    "_id": 30,
+    "description": "",
+    "name": "Best International Film"
+  },
+  {
+    "_id": 32,
+    "description": "",
+    "name": "Best Actor in a Leading Role"
+  },
+  {
+    "_id": 33,
+    "description": "",
+    "name": "Best Actor in a Supporting Role"
+  },
+  {
+    "_id": 34,
+    "description": "",
+    "name": "Best Actress in a Leading Role"
+  },
+  {
+    "_id": 35,
+    "description": "",
+    "name": "Best Actress in a Supporting Role"
+  },
+  {
+    "_id": 36,
+    "description": "",
+    "name": "Best Animated Film"
+  },
+  {
+    "_id": 39,
+    "description": "",
+    "name": "Best Documentary Film"
+  },
+  {
+    "_id": 40,
+    "description": "",
+    "name": "Best International Feature Film"
+  },
+  {
+    "_id": 42,
+    "description": "",
+    "name": "Best Screenplay Writing"
+  },
+  {
+    "_id": 43,
+    "description": "",
+    "name": "Best Original Web Series"
+  },
+  {
+    "_id": 44,
+    "description": "",
+    "name": "Best Short Film (Under 18 Category)"
+  }
+]

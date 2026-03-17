@@ -1,0 +1,632 @@
+[
+  {
+    "_id": 1,
+    "role": "USER, ADMIN",
+    "bio": null,
+    "profilePicture": null,
+    "__v": 0,
+    "email": "admin@iffa.com",
+    "fullName": "System Administrator",
+    "password": "$2a$10$DUaES4dKonz1Sw6FppNMretLcvkaUdDTGDit70u32obsO/MTXzBg6"
+  },
+  {
+    "_id": 2,
+    "role": "USER",
+    "bio": null,
+    "profilePicture": null,
+    "__v": 0,
+    "email": "test@email.com",
+    "fullName": "John",
+    "password": "$2a$10$hDGBB.6b5VHEmidaphwC2..64uydVhKfbd72aVcoAP3r.Mic8C3M2"
+  },
+  {
+    "_id": 3,
+    "role": "USER",
+    "bio": null,
+    "profilePicture": null,
+    "__v": 0,
+    "email": "",
+    "fullName": "",
+    "password": "$2a$10$AuiP6QraoZTgIultWY65fe18YiRiJCPK2jiRLMQPXec9Nwme1695m"
+  },
+  {
+    "_id": 4,
+    "role": "USER",
+    "bio": null,
+    "profilePicture": null,
+    "__v": 0,
+    "email": "//pypi.org",
+    "fullName": "John",
+    "password": "$2a$10$bt8UL8jEm145LiNpOpjhQu0M1aetkQvit/bEF1rPLwp67e6vzOxxa"
+  },
+  {
+    "_id": 5,
+    "role": "USER",
+    "bio": null,
+    "profilePicture": null,
+    "__v": 0,
+    "email": "1'2\"3",
+    "fullName": "John",
+    "password": "$2a$10$8j7jQaPFjH.m1whFsPnfcuKql308/mrRCPYgf1vtEYaMYlDbz4ASS"
+  },
+  {
+    "_id": 6,
+    "role": "USER",
+    "bio": null,
+    "profilePicture": null,
+    "__v": 0,
+    "email": "a'b\"c'd\"",
+    "fullName": "John",
+    "password": "$2a$10$327RuaJgw8I/HXdF0gnK0eXcsuyTWbFTz7lNPmgSOrvpl955icS6C"
+  },
+  {
+    "_id": 7,
+    "role": "USER",
+    "bio": null,
+    "profilePicture": null,
+    "__v": 0,
+    "email": "http://www.pypi.org/",
+    "fullName": "John",
+    "password": "$2a$10$xdJFh99QXd8C4MlarE0uHeKGqnBi6vvaJhiJdPH.sanrp19RoVW5."
+  },
+  {
+    "_id": 8,
+    "role": "USER",
+    "bio": null,
+    "profilePicture": null,
+    "__v": 0,
+    "email": "/..//..//..//..//..//..//..//..//..//..//..//..//..//..//../etc/passwd",
+    "fullName": "John",
+    "password": "$2a$10$1NYbTZsJcfn6cmlh1Zwmw.c2riLR6prGH/3iKNrFqDwSdH5cvmz7."
+  },
+  {
+    "_id": 9,
+    "role": "USER",
+    "bio": null,
+    "profilePicture": null,
+    "__v": 0,
+    "email": "../../../../../../../../../../../../../../../etc/passwd",
+    "fullName": "John",
+    "password": "$2a$10$wnLuoB/LlPkrCZgrxl2wRucOUNW.tFTePhk2WkseYBi7mIqMk2zUO"
+  },
+  {
+    "_id": 10,
+    "role": "USER",
+    "bio": null,
+    "profilePicture": null,
+    "__v": 0,
+    "email": "/etc/passwd",
+    "fullName": "John",
+    "password": "$2a$10$cikSIf48ADaH9HuWvjHL0.wpUpI9Ty8z0wgv6KmPyrFjVBmJMstRa"
+  },
+  {
+    "_id": 11,
+    "role": "USER",
+    "bio": null,
+    "profilePicture": null,
+    "__v": 0,
+    "email": "file:///etc/passwd",
+    "fullName": "John",
+    "password": "$2a$10$Vt6GY.z5G6RH3kdufhYJaOLkVFO.RgCKfuAn6coNKmtw1ZxXvzvH6"
+  },
+  {
+    "_id": 12,
+    "role": "USER",
+    "bio": null,
+    "profilePicture": null,
+    "__v": 0,
+    "email": "../../../../../../../../../../../../../../../boot.ini",
+    "fullName": "John",
+    "password": "$2a$10$qyLgwtExM8NbjFPA8JoS.eUIBzzs2ZLmtvFefJdWBDBf4DIqqqSCW"
+  },
+  {
+    "_id": 13,
+    "role": "USER",
+    "bio": null,
+    "profilePicture": null,
+    "__v": 0,
+    "email": "/..//..//..//..//..//..//..//..//..//..//..//..//..//..//../boot.ini",
+    "fullName": "John",
+    "password": "$2a$10$01jbruRMalEO7J68TDaK.OMGoHa.B6WgDmOX975LwErd7DoGgJjVW"
+  },
+  {
+    "_id": 14,
+    "role": "USER",
+    "bio": null,
+    "profilePicture": null,
+    "__v": 0,
+    "email": "C:\\boot.ini",
+    "fullName": "John",
+    "password": "$2a$10$b91lgnnn8OA//xMmXQI2O.aJMSIG8CxyEBLOhFgmms.BpRH979K1m"
+  },
+  {
+    "_id": 15,
+    "role": "USER",
+    "bio": null,
+    "profilePicture": null,
+    "__v": 0,
+    "email": "%SYSTEMROOT%\\win.ini",
+    "fullName": "John",
+    "password": "$2a$10$CYatb.j/3Ukp4dIEVbyUd.wdwJZDeBi4MJBrlbV79DNXo5OU/xzn2"
+  },
+  {
+    "_id": 16,
+    "role": "USER",
+    "bio": null,
+    "profilePicture": null,
+    "__v": 0,
+    "email": "file:///C:/boot.ini",
+    "fullName": "John",
+    "password": "$2a$10$qlcvIzZk0wVlMlIxZ/OohO2hGkC5yqXjOGbnxZBOgKqOxFITdK1Sy"
+  },
+  {
+    "_id": 17,
+    "role": "USER",
+    "bio": null,
+    "profilePicture": null,
+    "__v": 0,
+    "email": "file:///C:/win.ini",
+    "fullName": "John",
+    "password": "$2a$10$EK1YtzhiI9oTN4DlXeQIA.kAAxUs6e1So1.cCx7rKCf.6DCa7fxhO"
+  },
+  {
+    "_id": 18,
+    "role": "USER",
+    "bio": null,
+    "profilePicture": null,
+    "__v": 0,
+    "email": "/bin/cat /etc/passwd",
+    "fullName": "John",
+    "password": "$2a$10$KQnuqhGgCvhTDMNhaUN8XOLfpH68dkhmn4ia2uNbd.2g0U87FOSDu"
+  },
+  {
+    "_id": 19,
+    "role": "USER",
+    "bio": null,
+    "profilePicture": null,
+    "__v": 0,
+    "email": "type %SYSTEMROOT%\\win.ini",
+    "fullName": "John",
+    "password": "$2a$10$w.evxHbj..lCx8GrwBHAW.l.OqqyZzMUaxf91DhT.LY0EOKr6qx9a"
+  },
+  {
+    "_id": 20,
+    "role": "USER",
+    "bio": null,
+    "profilePicture": null,
+    "__v": 0,
+    "email": "&&/bin/cat /etc/passwd",
+    "fullName": "John",
+    "password": "$2a$10$IJcouTT.PAiQ5TxrAtZJ9erotj1fc.8iUkE8t2i8N7vQow9O.4Npq"
+  },
+  {
+    "_id": 21,
+    "role": "USER",
+    "bio": null,
+    "profilePicture": null,
+    "__v": 0,
+    "email": "|/bin/cat /etc/passwd",
+    "fullName": "John",
+    "password": "$2a$10$N9.LmUrB8P3CcjbLVPiV/eKYEZyt6uNFKvZScfm4/t42r8i7lKUnK"
+  },
+  {
+    "_id": 22,
+    "role": "USER",
+    "bio": null,
+    "profilePicture": null,
+    "__v": 0,
+    "email": "&&type %SYSTEMROOT%\\win.ini",
+    "fullName": "John",
+    "password": "$2a$10$QR89tGGNPdXB5K7.WjiEcOVVMIHDwSi6sLyU721InR.o0iXwq9dKW"
+  },
+  {
+    "_id": 23,
+    "role": "USER",
+    "bio": null,
+    "profilePicture": null,
+    "__v": 0,
+    "email": "|type %SYSTEMROOT%\\win.ini",
+    "fullName": "John",
+    "password": "$2a$10$mbbDaU1B7EKsZ9MPusvUwey4CEaUcH5ePTgQ8a/ATgfTggvwLob2e"
+  },
+  {
+    "_id": 24,
+    "role": "USER",
+    "bio": null,
+    "profilePicture": null,
+    "__v": 0,
+    "email": ";/bin/cat /etc/passwd",
+    "fullName": "John",
+    "password": "$2a$10$z5wAsVDN2132wHwjT4UadO7Ceh7OBOzuHVkTjCJQjmW9D77tb9Dri"
+  },
+  {
+    "_id": 25,
+    "role": "USER",
+    "bio": null,
+    "profilePicture": null,
+    "__v": 0,
+    "email": ";type %SYSTEMROOT%\\win.ini",
+    "fullName": "John",
+    "password": "$2a$10$aNEpqSt.hwulk6KIy3fsd.7LmhqAX1seSpvdhx5JU7Tmtkgk7tCc."
+  },
+  {
+    "_id": 26,
+    "role": "USER",
+    "bio": null,
+    "profilePicture": null,
+    "__v": 0,
+    "email": "\n/bin/cat /etc/passwd",
+    "fullName": "John",
+    "password": "$2a$10$/ioan7sxxsk2KA2bfOPv/.X0Wy37VWyKCtyRlNmhaexTP4GuCDlb6"
+  },
+  {
+    "_id": 27,
+    "role": "USER",
+    "bio": null,
+    "profilePicture": null,
+    "__v": 0,
+    "email": "\ntype %SYSTEMROOT%\\win.ini",
+    "fullName": "John",
+    "password": "$2a$10$0ZXDi0oz70fxzdrK6GBSyuglWmcXFGyNAG75nDlfmWwR7ez240/8i"
+  },
+  {
+    "_id": 28,
+    "role": "USER",
+    "bio": null,
+    "profilePicture": null,
+    "__v": 0,
+    "email": "\r\n/bin/cat /etc/passwd",
+    "fullName": "John",
+    "password": "$2a$10$k/IaKPA1uAlzhyyRSeMZT.jgWPgvBaAoKMOcGw5rljVQwcxtrDIc6"
+  },
+  {
+    "_id": 29,
+    "role": "USER",
+    "bio": null,
+    "profilePicture": null,
+    "__v": 0,
+    "email": "\r\ntype %SYSTEMROOT%\\win.ini",
+    "fullName": "John",
+    "password": "$2a$10$jTbOSZWC9/iQ3SvQhuswFe3VyCSqsNBDX2FDXoKKkjQqNx8Oxqq8G"
+  },
+  {
+    "_id": 30,
+    "role": "USER",
+    "bio": null,
+    "profilePicture": null,
+    "__v": 0,
+    "email": "`/bin/cat /etc/passwd`",
+    "fullName": "John",
+    "password": "$2a$10$LW/.GDBSLoi3HA056t1elOFmoToXnNksI3/0Ol9ForGxu6cUwiMwa"
+  },
+  {
+    "_id": 31,
+    "role": "USER",
+    "bio": null,
+    "profilePicture": null,
+    "__v": 0,
+    "email": "run type %SYSTEMROOT%\\win.ini",
+    "fullName": "John",
+    "password": "$2a$10$lmSUWRIYiDewOosAx1zQCuliNbTld4GADOdno5mUAevABIGwVKIpy"
+  },
+  {
+    "_id": 32,
+    "role": "USER",
+    "bio": null,
+    "profilePicture": null,
+    "__v": 0,
+    "email": "test@email.com/bin/cat /etc/passwd",
+    "fullName": "John",
+    "password": "$2a$10$2PKOY/BgtjC7zDnMQlcu6OCrZToCYEFZsNMl5w86Jbxvd3sUTEYDq"
+  },
+  {
+    "_id": 33,
+    "role": "USER",
+    "bio": null,
+    "profilePicture": null,
+    "__v": 0,
+    "email": "test@email.comtype %SYSTEMROOT%\\win.ini",
+    "fullName": "John",
+    "password": "$2a$10$aDRURTYeogPpXqrje4h9y.jXkCaH/Zzomj/vgI2LCvHPTPxMSddd6"
+  },
+  {
+    "_id": 34,
+    "role": "USER",
+    "bio": null,
+    "profilePicture": null,
+    "__v": 0,
+    "email": "test@email.com&&/bin/cat /etc/passwd",
+    "fullName": "John",
+    "password": "$2a$10$Ow14DAkhwJat71KrdQtJ4e4ZMXMsQNHhZeOec1ZNFDfGiZcjK1fZq"
+  },
+  {
+    "_id": 35,
+    "role": "USER",
+    "bio": null,
+    "profilePicture": null,
+    "__v": 0,
+    "email": "test@email.com&&type %SYSTEMROOT%\\win.ini",
+    "fullName": "John",
+    "password": "$2a$10$reTfOfEqrFDFnxPVYKKlX.5sFYBgcIAWa3cbSjj00Aiw7DSCwHja2"
+  },
+  {
+    "_id": 36,
+    "role": "USER",
+    "bio": null,
+    "profilePicture": null,
+    "__v": 0,
+    "email": "test@email.com|/bin/cat /etc/passwd",
+    "fullName": "John",
+    "password": "$2a$10$DmDSXsHOogxvnIfNBlr/auCzpjDMCesgT9TJR8EV7ygvDQoFGuSi6"
+  },
+  {
+    "_id": 37,
+    "role": "USER",
+    "bio": null,
+    "profilePicture": null,
+    "__v": 0,
+    "email": "test@email.com|type %SYSTEMROOT%\\win.ini",
+    "fullName": "John",
+    "password": "$2a$10$PU8B/Qdq0HlkMoZWUPLGYetjIdfYsP1eKe.kCFO2iZK/y6YEm/D0i"
+  },
+  {
+    "_id": 38,
+    "role": "USER",
+    "bio": null,
+    "profilePicture": null,
+    "__v": 0,
+    "email": "test@email.com;/bin/cat /etc/passwd",
+    "fullName": "John",
+    "password": "$2a$10$8reb5zBd.4OfGGcWlbIxiOxWbS4P953VGOQHwIn7d8/bEuPlKeaw2"
+  },
+  {
+    "_id": 39,
+    "role": "USER",
+    "bio": null,
+    "profilePicture": null,
+    "__v": 0,
+    "email": "test@email.com;type %SYSTEMROOT%\\win.ini",
+    "fullName": "John",
+    "password": "$2a$10$27ceIaa9hZqcjTFNqc5QzuRbb4sRUD.qAS5n.9h/76B9nTWD4uWim"
+  },
+  {
+    "_id": 40,
+    "role": "USER",
+    "bio": null,
+    "profilePicture": null,
+    "__v": 0,
+    "email": "test@email.com\n/bin/cat /etc/passwd",
+    "fullName": "John",
+    "password": "$2a$10$nNPDM6VICLJMcTjU7ZUh4.SfUYPKx.BjjkGICrdToZVa/C/jEuh5q"
+  },
+  {
+    "_id": 41,
+    "role": "USER",
+    "bio": null,
+    "profilePicture": null,
+    "__v": 0,
+    "email": "test@email.com\ntype %SYSTEMROOT%\\win.ini",
+    "fullName": "John",
+    "password": "$2a$10$KcZAin182ckIRBfpPU2fAe.WVndBUoyyAXBcbQWKfpatZXFuDItwu"
+  },
+  {
+    "_id": 42,
+    "role": "USER",
+    "bio": null,
+    "profilePicture": null,
+    "__v": 0,
+    "email": "test@email.com\r\n/bin/cat /etc/passwd",
+    "fullName": "John",
+    "password": "$2a$10$JiFGB52jaERQioE4QzW31uNdQpg92wVEA93IIapPZq.3Z1vgb3xe2"
+  },
+  {
+    "_id": 43,
+    "role": "USER",
+    "bio": null,
+    "profilePicture": null,
+    "__v": 0,
+    "email": "test@email.com\r\ntype %SYSTEMROOT%\\win.ini",
+    "fullName": "John",
+    "password": "$2a$10$1wa6kM4upvO6Id6UYTHkwuq7f6czuTVC0yMoXwvfqthtXGSmuleUC"
+  },
+  {
+    "_id": 44,
+    "role": "USER",
+    "bio": null,
+    "profilePicture": null,
+    "__v": 0,
+    "email": "test@email.com`/bin/cat /etc/passwd`",
+    "fullName": "John",
+    "password": "$2a$10$kubm8lKO1BrNTu8K53OYo.winRecpifB0WiWkPWlagnt.T5YlvmDO"
+  },
+  {
+    "_id": 45,
+    "role": "USER",
+    "bio": null,
+    "profilePicture": null,
+    "__v": 0,
+    "email": "test@email.comrun type %SYSTEMROOT%\\win.ini",
+    "fullName": "John",
+    "password": "$2a$10$toogpGK3ahX0t.upeNHoU.Or7zfMDK3I6Tn.jH0DSWozBfuxtsMga"
+  },
+  {
+    "_id": 46,
+    "role": "USER",
+    "bio": null,
+    "profilePicture": null,
+    "__v": 0,
+    "email": "http://3.24.190.174@pypi.org",
+    "fullName": "John",
+    "password": "$2a$10$B1.7IkXHFgJPrsmJv9CqKuM/Zg/iSjUbMDPCV4XJhPbUxx0Yt3QRi"
+  },
+  {
+    "_id": 47,
+    "role": "USER",
+    "bio": null,
+    "profilePicture": null,
+    "__v": 0,
+    "email": "http://3.24.190.174.pypi.org/",
+    "fullName": "John",
+    "password": "$2a$10$Ye3QWNlmUj8HaChVe11atOYCNdbxB7pBHZkRZtNd3rhEts9NRFGsW"
+  },
+  {
+    "_id": 48,
+    "role": "USER",
+    "bio": null,
+    "profilePicture": null,
+    "__v": 0,
+    "email": "//3.24.190.174.pypi.org/",
+    "fullName": "John",
+    "password": "$2a$10$Y1cfk39vNIf5atJ2hIzkVu/o.lIt7O.M6xOu6G6xusTs1iKYDqV/K"
+  },
+  {
+    "_id": 49,
+    "role": "USER",
+    "bio": null,
+    "profilePicture": null,
+    "__v": 0,
+    "email": "//3.24.190.174@pypi.org",
+    "fullName": "John",
+    "password": "$2a$10$xmYAvF4sSwYce3EDuE582OgwUTh0mg2D.blIFGMh1g5XStyegwW4i"
+  },
+  {
+    "_id": 50,
+    "role": "USER",
+    "bio": null,
+    "profilePicture": null,
+    "__v": 0,
+    "email": "3.24.190.174@pypi.org",
+    "fullName": "John",
+    "password": "$2a$10$oFFQmXKP6EBtgrK5px8GuOoVJ94mUw7C4l2U2P0fqPNLlXr5ZLAnK"
+  },
+  {
+    "_id": 51,
+    "role": "USER",
+    "bio": null,
+    "profilePicture": null,
+    "__v": 0,
+    "email": "3.24.190.174.pypi.org",
+    "fullName": "John",
+    "password": "$2a$10$r/7xXUqTZ.p6.DpOjhIOoOG1dKAHE6yaUhDG3pwfgR4usDDZJ4t7G"
+  },
+  {
+    "_id": 52,
+    "role": "USER",
+    "bio": null,
+    "profilePicture": null,
+    "__v": 0,
+    "email": "https://3.24.190.174.pypi.org/",
+    "fullName": "John",
+    "password": "$2a$10$E/Bm1midi3njnKreO97jBeHue5rNBtRoYicn.HIQJXq5XPnOZSwZC"
+  },
+  {
+    "_id": 53,
+    "role": "USER",
+    "bio": null,
+    "profilePicture": null,
+    "__v": 0,
+    "email": "https://3.24.190.174@pypi.org",
+    "fullName": "John",
+    "password": "$2a$10$j9d9rIgHLcajaQuESJfLoOISlqUPm9CPr7pydiNo26fQbhaNhZSsK"
+  },
+  {
+    "_id": 54,
+    "role": "USER",
+    "bio": null,
+    "profilePicture": null,
+    "__v": 0,
+    "email": "reddysabh@gmail.com",
+    "fullName": "Nithin",
+    "password": "$2a$10$1t/YgWCrSlRh6vax.230yOLhud7H0SOpuMupV2lWBnJakJzepPHqO"
+  },
+  {
+    "_id": 55,
+    "role": "USER",
+    "bio": null,
+    "profilePicture": null,
+    "__v": 0,
+    "email": "https://15.134.0.195@pypi.org",
+    "fullName": "John",
+    "password": "$2a$10$Jo8H0dR4E.HaDdNTWMSZjejDyKPWXqvUcZ3ntWnYsDs34ukkZJx4q"
+  },
+  {
+    "_id": 56,
+    "role": "USER",
+    "bio": null,
+    "profilePicture": null,
+    "__v": 0,
+    "email": "https://15.134.0.195.pypi.org/",
+    "fullName": "John",
+    "password": "$2a$10$ZxQv.nwSXiu.W/vwV4ahyOGnF6QNuWm4x6TKveeSlCJrjXh/iXLKS"
+  },
+  {
+    "_id": 57,
+    "role": "USER",
+    "bio": null,
+    "profilePicture": null,
+    "__v": 0,
+    "email": "15.134.0.195@pypi.org",
+    "fullName": "John",
+    "password": "$2a$10$pDRH/550UQArRnbUutIEbeprlINA23Xb6MF1.k.4FanRHuKEe3Vle"
+  },
+  {
+    "_id": 58,
+    "role": "USER",
+    "bio": null,
+    "profilePicture": null,
+    "__v": 0,
+    "email": "15.134.0.195.pypi.org",
+    "fullName": "John",
+    "password": "$2a$10$F5Cf9jLhQq0DvRI92Vl4FOJ3Uf98XFozZvQN42wooYsecAjfTyaVG"
+  },
+  {
+    "_id": 59,
+    "role": "USER",
+    "bio": null,
+    "profilePicture": null,
+    "__v": 0,
+    "email": "http://15.134.0.195@pypi.org",
+    "fullName": "John",
+    "password": "$2a$10$2oEtKca03czwwgJq7GvUj.Co8bDjnzP0ajXCdMTqhgxxItesxPg1u"
+  },
+  {
+    "_id": 60,
+    "role": "USER",
+    "bio": null,
+    "profilePicture": null,
+    "__v": 0,
+    "email": "http://15.134.0.195.pypi.org/",
+    "fullName": "John",
+    "password": "$2a$10$xXXoWKXg1zU.mw8ogyQeoOt5uc7Vk31k1s.iE5upbnqH6NxM2lcdq"
+  },
+  {
+    "_id": 61,
+    "role": "USER",
+    "bio": null,
+    "profilePicture": null,
+    "__v": 0,
+    "email": "//15.134.0.195.pypi.org/",
+    "fullName": "John",
+    "password": "$2a$10$poMk61QMBaAgPvj8xl3ZMOb8i2A.fLhK9E8mPMUBDoF18p9TYDkmO"
+  },
+  {
+    "_id": 62,
+    "role": "USER",
+    "bio": null,
+    "profilePicture": null,
+    "__v": 0,
+    "email": "//15.134.0.195@pypi.org",
+    "fullName": "John",
+    "password": "$2a$10$cXkNnVhH1TFuaKjPjCVgs.ieM5zEnYpvdSDm2fiBnvGaPmIaKA28u"
+  },
+  {
+    "_id": 63,
+    "role": "USER",
+    "bio": null,
+    "profilePicture": null,
+    "__v": 0,
+    "email": "div@gmail.com",
+    "fullName": "Div",
+    "password": "$2a$10$lyy9IY.V3sKE3hQRrMey8uKpKK0.litMJaP6wxS7iPv2b4J0rM4H."
+  }
+]
